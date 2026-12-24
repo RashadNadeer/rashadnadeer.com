@@ -177,7 +177,7 @@
                     </div>
                     <h2 class="text-2xl font-bold text-navy mb-3">AWS Cloud Computing</h2>
                     <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module<span class="sidebar-hint"> from the sidebar</span> to explore detailed notes — from cloud fundamentals and IAM through compute (EC2, Lambda, ECS), storage (S3, EBS, EFS), databases (RDS, DynamoDB), networking (VPC, ALB, Route 53), observability, and the Well-Architected Framework.</p>
-                    <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-400">
+                    <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-500">
                         <span class="bg-surface px-3 py-1 rounded-full">9 Modules</span>
                         <span class="bg-surface px-3 py-1 rounded-full">20 Topics</span>
                     </div>
@@ -690,10 +690,10 @@ function showTopics(id) {
         '<i class="fas fa-chevron-right topic-card-arrow"></i></div>'
     ).join('');
     el.innerHTML =
-        '<div class="mb-7"><div class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-1">Module</div>' +
+        '<div class="mb-7"><div class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-1">Module</div>' +
         '<h1 class="text-2xl font-extrabold text-navy leading-tight">' + week.name + '</h1>' +
-        '<p class="text-sm text-gray-400 mt-1">' + week.topics.length + ' topics</p></div>' +
-        '<div class="mb-1 text-[11px] font-bold uppercase tracking-widest text-gray-400">Topics</div>' +
+        '<p class="text-sm text-gray-500 mt-1">' + week.topics.length + ' topics</p></div>' +
+        '<div class="mb-1 text-[11px] font-bold uppercase tracking-widest text-gray-500">Topics</div>' +
         cards;
 }
 function formatContent(raw) {

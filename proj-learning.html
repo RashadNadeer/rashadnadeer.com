@@ -147,7 +147,7 @@
                     </div>
                     <h2 class="text-2xl font-bold text-navy mb-3">Project Management</h2>
                     <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module<span class="sidebar-hint"> from the sidebar</span> — covering PMBOK fundamentals, scheduling, EVM, risk management, stakeholder engagement, and Agile PM approaches.</p>
-                    <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-400">
+                    <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-500">
                         <span class="bg-surface px-3 py-1 rounded-full">5 Modules</span>
                         <span class="bg-surface px-3 py-1 rounded-full">11 Topics</span>
                         <span class="bg-surface px-3 py-1 rounded-full">4 Templates</span>
@@ -459,7 +459,7 @@ function showTopics(id) {
     ).join('');
     let tmpl = '';
     if (id === TEMPLATE_MODULE) {
-        tmpl = '<div class="mt-6 mb-1 text-[11px] font-bold uppercase tracking-widest text-gray-400">Templates</div>' +
+        tmpl = '<div class="mt-6 mb-1 text-[11px] font-bold uppercase tracking-widest text-gray-500">Templates</div>' +
             TEMPLATES.map(t =>
                 '<a class="template-card" href="' + t.file + '" download>' +
                 '<div class="template-icon"><i class="fas ' + t.icon + ' text-sm" style="color:#7C3AED"></i></div>' +
@@ -468,11 +468,11 @@ function showTopics(id) {
             ).join('');
     }
     el.innerHTML =
-        '<div class="mb-7"><div class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-1">Module</div>' +
+        '<div class="mb-7"><div class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-1">Module</div>' +
         '<h1 class="text-2xl font-extrabold text-navy leading-tight">' + week.name + '</h1>' +
-        '<p class="text-sm text-gray-400 mt-1">' + week.topics.length + ' topics' +
+        '<p class="text-sm text-gray-500 mt-1">' + week.topics.length + ' topics' +
         (id === TEMPLATE_MODULE ? ' &nbsp;&middot;&nbsp; 4 templates' : '') + '</p></div>' +
-        '<div class="mb-1 text-[11px] font-bold uppercase tracking-widest text-gray-400">Topics</div>' +
+        '<div class="mb-1 text-[11px] font-bold uppercase tracking-widest text-gray-500">Topics</div>' +
         cards + tmpl;
 }
 function formatContent(raw) {

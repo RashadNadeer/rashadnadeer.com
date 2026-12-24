@@ -37,4 +37,9 @@
     #sidebar.mobile-open .view-btn:focus-visible { outline:2px solid #0C1220; outline-offset:2px; }
 
     .sidebar-hint { display:none; }
+
+    /* Long links and code in the notes wrap instead of pushing the page sideways */
+    #state-notes { min-width:0; overflow-wrap:anywhere; }
+    #state-notes code { white-space:normal; }
+    #state-notes pre code { white-space:pre; overflow-wrap:normal; }
 }
