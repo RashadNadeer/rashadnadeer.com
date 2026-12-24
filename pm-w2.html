@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config={theme:{extend:{colors:{navy:'#0C1220',accent:{ DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' },teal:'#0D9488',surface:'#EDF2F7',dark:'#111827',warm:'#FAFAF8'},fontFamily:{sans:['Inter','ui-sans-serif','system-ui','sans-serif']}}}}</script>
+    <script>tailwind.config={theme:{extend:{colors:{navy:'#0C1220', mint: '#F2FBF7',accent:{ DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' },teal:'#0D9488',surface:'#EDF2F7',dark:'#111827',warm:'#FAFAF8'},fontFamily:{sans:['Inter','ui-sans-serif','system-ui','sans-serif']}}}}</script>
     <style>
         html{scroll-behavior:smooth}body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
         ::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#EDF2F7}::-webkit-scrollbar-thumb{background:#CBD5E1;border-radius:8px}
@@ -48,39 +48,39 @@
 </head>
 <body class="bg-warm text-dark">
 
-<nav class="fixed top-0 left-0 right-0 z-50 bg-navy border-b border-white/10">
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 py-4 flex items-center justify-between">
-        <a href="index.html" class="text-gray-200 font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
+        <a href="index.html" class="text-navy font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
         <div class="flex items-center gap-6">
-            <a href="learn.html" class="text-gray-400 hover:text-white text-sm font-medium transition-colors flex items-center gap-1.5"><i class="fas fa-arrow-left text-xs"></i> Learning Hub</a>
+            <a href="learn.html" class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors flex items-center gap-1.5"><i class="fas fa-arrow-left text-xs"></i> Learning Hub</a>
             <a href="learn.html" class="bg-accent text-navy text-sm font-semibold px-4 py-2 rounded-lg hover:bg-accent-hover transition-colors">PM Module</a>
         </div>
     </div>
 </nav>
 
-<div class="pt-20 pb-0 bg-navy border-b border-white/10">
+<div class="pt-20 pb-0 bg-mint border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 py-3 flex items-center gap-2 text-xs text-gray-500">
-        <a href="learn.html" class="hover:text-gray-300 transition-colors">Learning Hub</a>
+        <a href="learn.html" class="hover:text-navy transition-colors">Learning Hub</a>
         <i class="fas fa-chevron-right text-[9px]"></i>
-        <a href="learn.html" class="hover:text-gray-300 transition-colors">Product Management</a>
+        <a href="learn.html" class="hover:text-navy transition-colors">Product Management</a>
         <i class="fas fa-chevron-right text-[9px]"></i>
-        <span class="text-accent font-semibold">Week 2</span>
+        <span class="text-accent-deep font-semibold">Week 2</span>
     </div>
 </div>
 
-<div class="bg-navy pb-8">
+<div class="bg-mint pb-8">
     <div class="max-w-[1400px] mx-auto px-10 pt-8">
         <div class="flex flex-wrap items-start justify-between gap-6 mb-8">
             <div>
                 <div class="flex items-center gap-3 mb-3">
-                    <span class="inline-flex items-center gap-1.5 bg-accent/20 text-accent text-xs font-bold px-3 py-1 rounded-full">Week 2 of 7</span>
-                    <span class="inline-flex items-center gap-1.5 bg-green-500/20 text-green-300 text-xs font-semibold px-3 py-1 rounded-full"><i class="fas fa-check text-[10px]"></i> Completed</span>
+                    <span class="inline-flex items-center gap-1.5 bg-accent/20 text-accent-deep text-xs font-bold px-3 py-1 rounded-full">Week 2 of 7</span>
+                    <span class="inline-flex items-center gap-1.5 bg-green-500/20 text-green-700 text-xs font-semibold px-3 py-1 rounded-full"><i class="fas fa-check text-[10px]"></i> Completed</span>
                 </div>
-                <h1 class="text-3xl font-extrabold text-white mb-2 tracking-tight">Increasing Repeat Orders</h1>
-                <p class="text-gray-400 text-sm max-w-xl">In this assignment, you will develop a focused user research strategy to understand user behaviour and use those insights to create various user segments to target.</p>
+                <h1 class="text-3xl font-extrabold text-navy mb-2 tracking-tight">Increasing Repeat Orders</h1>
+                <p class="text-gray-600 text-sm max-w-xl">In this assignment, you will develop a focused user research strategy to understand user behaviour and use those insights to create various user segments to target.</p>
             </div>
             <div class="flex gap-2 flex-shrink-0">
-                <a href="pm-w1.html" class="px-4 py-2 bg-white/10 hover:bg-white/20 text-gray-300 text-sm rounded-lg transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Week 1</a>
+                <a href="pm-w1.html" class="px-4 py-2 bg-gray-100 hover:bg-gray-100 text-gray-700 text-sm rounded-lg transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Week 1</a>
                 <a href="pm-w3.html" class="px-4 py-2 bg-accent hover:bg-accent-hover text-navy text-sm rounded-lg transition-colors flex items-center gap-2">Week 3 <i class="fas fa-arrow-right text-xs"></i></a>
             </div>
         </div>
@@ -408,13 +408,13 @@
     </div>
 </div>
 
-<footer class="bg-navy mt-16 py-6 border-t border-white/10">
+<footer class="bg-white mt-16 py-6 border-t border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 flex flex-wrap items-center justify-between gap-4 text-sm">
         <div class="text-gray-500">Week 2 of 7 — Product Management Module</div>
         <div class="flex items-center gap-4">
-            <a href="pm-w1.html" class="text-gray-400 hover:text-white transition-colors flex items-center gap-1"><i class="fas fa-arrow-left text-xs"></i> Week 1</a>
-            <a href="learn.html" class="text-gray-400 hover:text-white transition-colors">Learning Hub</a>
-            <a href="pm-w3.html" class="text-accent hover:text-white transition-colors flex items-center gap-1">Week 3 <i class="fas fa-arrow-right text-xs"></i></a>
+            <a href="pm-w1.html" class="text-gray-600 hover:text-accent-deep transition-colors flex items-center gap-1"><i class="fas fa-arrow-left text-xs"></i> Week 1</a>
+            <a href="learn.html" class="text-gray-600 hover:text-accent-deep transition-colors">Learning Hub</a>
+            <a href="pm-w3.html" class="text-accent-deep hover:text-accent-deep transition-colors flex items-center gap-1">Week 3 <i class="fas fa-arrow-right text-xs"></i></a>
         </div>
     </div>
 </footer>

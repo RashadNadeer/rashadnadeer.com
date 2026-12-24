@@ -13,7 +13,7 @@
             theme: {
                 extend: {
                     colors: {
-                        navy: '#0C1220', accent: { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' }, teal: '#0D9488',
+                        navy: '#0C1220', mint: '#F2FBF7', accent: { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' }, teal: '#0D9488',
                         surface: '#EDF2F7', dark: '#111827', warm: '#FAFAF8'
                     },
                     fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] }
@@ -76,7 +76,7 @@
         .callout-blue { background: #F2FBF7; border-left: 3px solid #24DC9D; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
         .callout-amber { background: #fffbeb; border-left: 3px solid #f59e0b; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
         .callout-teal  { background: #f0fdfa; border-left: 3px solid #0D9488; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
-        .callout-navy  { background: #0C1220; padding: 1.25rem 1.5rem; border-radius: 10px; margin: 1rem 0; }
+        .callout-navy  { background: #F2FBF7; border: 1px solid rgba(36,220,157,0.3); padding: 1.25rem 1.5rem; border-radius: 10px; margin: 1rem 0; }
     </style>
 
     <!-- Google Analytics -->
@@ -95,11 +95,11 @@
 <body class="bg-warm text-dark">
 
 <!-- NAV -->
-<nav class="fixed top-0 left-0 right-0 z-50 bg-navy border-b border-white/10">
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 py-4 flex items-center justify-between">
-        <a href="index.html" class="text-gray-200 font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
+        <a href="index.html" class="text-navy font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
         <div class="flex items-center gap-6">
-            <a href="learn.html" class="text-gray-400 hover:text-white text-sm font-medium transition-colors flex items-center gap-1.5">
+            <a href="learn.html" class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors flex items-center gap-1.5">
                 <i class="fas fa-arrow-left text-xs"></i> Learning Hub
             </a>
         </div>
@@ -107,29 +107,29 @@
 </nav>
 
 <!-- BREADCRUMB + HEADER -->
-<div class="bg-navy pt-20 pb-8 border-b border-white/10">
+<div class="bg-mint pt-20 pb-8 border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10">
         <!-- Breadcrumb -->
         <div class="flex items-center gap-2 text-xs text-gray-500 mb-6">
-            <a href="learn.html" class="hover:text-gray-300 transition-colors">Learning Hub</a>
+            <a href="learn.html" class="hover:text-navy transition-colors">Learning Hub</a>
             <i class="fas fa-chevron-right text-[9px]"></i>
-            <a href="learn.html" class="hover:text-gray-300 transition-colors">Product Management</a>
+            <a href="learn.html" class="hover:text-navy transition-colors">Product Management</a>
             <i class="fas fa-chevron-right text-[9px]"></i>
-            <span class="text-accent font-semibold">Week 1</span>
+            <span class="text-accent-deep font-semibold">Week 1</span>
         </div>
 
         <!-- Title row -->
         <div class="flex flex-wrap items-start justify-between gap-5 mb-7">
             <div>
                 <div class="flex items-center gap-3 mb-2">
-                    <span class="bg-accent/20 text-accent text-xs font-bold px-3 py-1 rounded-full">Week 1 of 7</span>
-                    <span class="bg-white/10 text-gray-300 text-xs px-3 py-1 rounded-full">Self Study Complete</span>
+                    <span class="bg-accent/20 text-accent-deep text-xs font-bold px-3 py-1 rounded-full">Week 1 of 7</span>
+                    <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">Self Study Complete</span>
                 </div>
-                <h1 class="text-3xl font-extrabold text-white tracking-tight mb-1">Problem Solving Mindset</h1>
-                <p class="text-gray-400 text-sm">3 resources · 1 interview prep session · 1 assignment exercise</p>
+                <h1 class="text-3xl font-extrabold text-navy tracking-tight mb-1">Problem Solving Mindset</h1>
+                <p class="text-gray-600 text-sm">3 resources · 1 interview prep session · 1 assignment exercise</p>
             </div>
             <div class="flex gap-2 flex-shrink-0">
-                <span class="px-4 py-2 bg-white/10 text-gray-500 text-sm rounded-lg cursor-not-allowed">← Week 0</span>
+                <span class="px-4 py-2 bg-gray-100 text-gray-500 text-sm rounded-lg cursor-not-allowed">← Week 0</span>
                 <a href="pm-w2.html" class="px-4 py-2 bg-accent hover:bg-accent-hover text-navy text-sm rounded-lg transition-colors flex items-center gap-2">Week 2 <i class="fas fa-arrow-right text-xs"></i></a>
             </div>
         </div>
@@ -237,41 +237,41 @@
 
                         <h3>Issue Tree — Applied to Urban Company Plus</h3>
                         <div class="callout-navy">
-                            <div class="text-white font-bold text-sm mb-4">Problem: Decline in Plus member retention rate</div>
+                            <div class="text-navy font-bold text-sm mb-4">Problem: Decline in Plus member retention rate</div>
                             <div class="space-y-4 text-sm">
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">A — Acquisition Quality</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">A — Acquisition Quality</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>A1 — Wrong customer segment acquired through promotions</div>
                                         <div>A2 — Misleading offers attracting deal-seekers who never intended to stay</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">B — Product Value Gap</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">B — Product Value Gap</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>B1 — Service quality below what was expected at sign-up</div>
                                         <div>B2 — Plus benefits not clearly visible or communicated in the app</div>
                                         <div>B3 — Low usage of features that are exclusive to Plus members</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">C — Pricing and Perceived Value</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">C — Pricing and Perceived Value</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>C1 — Subscription feels too expensive relative to how often the user books</div>
                                         <div>C2 — Renewal experience is friction-heavy or lacks a timely reminder</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">D — Service and Support Experience</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">D — Service and Support Experience</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>D1 — Service professional no-shows or late arrivals</div>
                                         <div>D2 — Complaints not resolved quickly enough for Plus members</div>
                                         <div>D3 — No differentiated support experience for Plus vs standard users</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">E — External Factors</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">E — External Factors</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>E1 — Competitors offering better pricing or perks</div>
                                         <div>E2 — Seasonal drop in service demand</div>
                                     </div>
@@ -352,26 +352,26 @@
                                 <div class="text-center">
                                     <div class="inline-block bg-accent text-navy text-sm font-bold px-5 py-2 rounded-lg">Business Outcome: Plus Member Retention Rate</div>
                                 </div>
-                                <div class="text-center text-gray-500 text-xs">↓ directly influenced by</div>
+                                <div class="text-center text-gray-600 text-xs">↓ directly influenced by</div>
                                 <div class="grid grid-cols-2 gap-3">
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome A</div>
-                                        <div class="text-white text-sm">Engagement rate with Plus-exclusive features</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome A</div>
+                                        <div class="text-navy text-sm">Engagement rate with Plus-exclusive features</div>
                                     </div>
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome B</div>
-                                        <div class="text-white text-sm">Successful service bookings per month</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome B</div>
+                                        <div class="text-navy text-sm">Successful service bookings per month</div>
                                     </div>
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome C</div>
-                                        <div class="text-white text-sm">Onboarding completion rate for new Plus members</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome C</div>
+                                        <div class="text-navy text-sm">Onboarding completion rate for new Plus members</div>
                                     </div>
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome D</div>
-                                        <div class="text-white text-sm">Post-service satisfaction score (NPS)</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome D</div>
+                                        <div class="text-navy text-sm">Post-service satisfaction score (NPS)</div>
                                     </div>
                                 </div>
-                                <div class="text-center text-gray-500 text-xs mt-2">↓ each outcome driven by input metrics (session frequency, feature clicks, booking success rate...)</div>
+                                <div class="text-center text-gray-600 text-xs mt-2">↓ each outcome driven by input metrics (session frequency, feature clicks, booking success rate...)</div>
                             </div>
                         </div>
 
@@ -456,16 +456,16 @@
                         <div class="callout-navy">
                             <div class="text-sm space-y-3">
                                 <div class="flex gap-3">
-                                    <div class="text-accent font-bold w-28 flex-shrink-0">Issue Tree</div>
-                                    <div class="text-gray-300">Fully in Problem Space — maps every possible reason why retention is dropping</div>
+                                    <div class="text-accent-deep font-bold w-28 flex-shrink-0">Issue Tree</div>
+                                    <div class="text-gray-700">Fully in Problem Space — maps every possible reason why retention is dropping</div>
                                 </div>
                                 <div class="flex gap-3">
-                                    <div class="text-accent font-bold w-28 flex-shrink-0">KPI Tree</div>
-                                    <div class="text-gray-300">Also Problem Space — maps which product outcomes drive the business outcome, so you know where to look</div>
+                                    <div class="text-accent-deep font-bold w-28 flex-shrink-0">KPI Tree</div>
+                                    <div class="text-gray-700">Also Problem Space — maps which product outcomes drive the business outcome, so you know where to look</div>
                                 </div>
                                 <div class="flex gap-3">
-                                    <div class="text-gray-500 font-bold w-28 flex-shrink-0">Not asked yet</div>
-                                    <div class="text-gray-500">Feature ideas, solutions, what to build — that comes in later weeks</div>
+                                    <div class="text-gray-600 font-bold w-28 flex-shrink-0">Not asked yet</div>
+                                    <div class="text-gray-600">Feature ideas, solutions, what to build — that comes in later weeks</div>
                                 </div>
                             </div>
                         </div>
@@ -555,11 +555,11 @@
 
                         <h3>Example — How to open a PM interview answer</h3>
                         <div class="callout-navy">
-                            <div class="text-gray-400 text-xs mb-2">Interviewer: "How would you improve Urban Company?"</div>
-                            <div class="text-white text-sm space-y-2">
-                                <div><span class="text-accent font-semibold">Clarify goal:</span> "Before I answer, can I clarify — are we looking to improve retention, acquisition, or revenue? And is the focus on the Plus subscription or the broader platform?"</div>
-                                <div><span class="text-accent font-semibold">Confirm user:</span> "Should I focus on existing Plus members, new users, or service professionals?"</div>
-                                <div><span class="text-accent font-semibold">State approach:</span> "Given that context, I would structure this by first understanding why users are dropping off, then identifying the highest-impact product outcome to improve..."</div>
+                            <div class="text-gray-600 text-xs mb-2">Interviewer: "How would you improve Urban Company?"</div>
+                            <div class="text-navy text-sm space-y-2">
+                                <div><span class="text-accent-deep font-semibold">Clarify goal:</span> "Before I answer, can I clarify — are we looking to improve retention, acquisition, or revenue? And is the focus on the Plus subscription or the broader platform?"</div>
+                                <div><span class="text-accent-deep font-semibold">Confirm user:</span> "Should I focus on existing Plus members, new users, or service professionals?"</div>
+                                <div><span class="text-accent-deep font-semibold">State approach:</span> "Given that context, I would structure this by first understanding why users are dropping off, then identifying the highest-impact product outcome to improve..."</div>
                             </div>
                         </div>
 
@@ -656,12 +656,12 @@
 </div>
 
 <!-- FOOTER -->
-<footer class="bg-navy mt-16 py-6 border-t border-white/10">
+<footer class="bg-white mt-16 py-6 border-t border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 flex flex-wrap items-center justify-between gap-4 text-sm">
         <div class="text-gray-500">Week 1 — Problem Solving Mindset</div>
         <div class="flex items-center gap-5">
-            <a href="learn.html" class="text-gray-400 hover:text-white transition-colors">Learning Hub</a>
-            <a href="pm-w2.html" class="text-accent hover:text-white transition-colors flex items-center gap-1.5">Week 2 <i class="fas fa-arrow-right text-xs"></i></a>
+            <a href="learn.html" class="text-gray-600 hover:text-accent-deep transition-colors">Learning Hub</a>
+            <a href="pm-w2.html" class="text-accent-deep hover:text-accent-deep transition-colors flex items-center gap-1.5">Week 2 <i class="fas fa-arrow-right text-xs"></i></a>
         </div>
     </div>
 </footer>

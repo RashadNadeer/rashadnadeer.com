@@ -16,7 +16,7 @@
             theme: {
                 extend: {
                     colors: {
-                        navy:   '#0C1220',
+                        navy:   '#0C1220', mint: '#F2FBF7',
                         accent: { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' },
                         teal:   '#0D9488',
                         surface:'#EDF2F7',
@@ -99,49 +99,49 @@
 <body class="bg-surface text-dark">
 
 <!-- ── NAV ── -->
-<nav class="fixed top-0 left-0 right-0 z-50 bg-navy backdrop-blur-md border-b border-white/10">
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white backdrop-blur-md border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 py-4 flex items-center justify-between">
-        <a href="index.html" class="text-gray-200 font-bold text-2xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
+        <a href="index.html" class="text-navy font-bold text-2xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
         <div class="flex items-center gap-6">
-            <a href="index.html#about"           class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">About</a>
-            <a href="index.html#experience"      class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">Experience</a>
-            <a href="index.html#certifications"  class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">Certifications</a>
+            <a href="index.html#about"           class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors hidden md:block">About</a>
+            <a href="index.html#experience"      class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors hidden md:block">Experience</a>
+            <a href="index.html#certifications"  class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors hidden md:block">Certifications</a>
             <a href="learn.html" class="bg-accent text-navy text-sm font-semibold px-4 py-2 rounded-lg hover:bg-accent-hover transition-colors">Learning Hub</a>
-            <a href="index.html#contact" class="border border-white/20 text-gray-300 hover:border-accent hover:text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors hidden md:block">Contact</a>
+            <a href="index.html#contact" class="border border-gray-300 text-gray-700 hover:border-accent hover:text-accent-deep text-sm font-semibold px-4 py-2 rounded-lg transition-colors hidden md:block">Contact</a>
         </div>
     </div>
 </nav>
 
 <!-- ── HERO ── -->
-<section class="pt-24 pb-16 bg-navy relative overflow-hidden">
+<section class="pt-24 pb-16 bg-mint relative overflow-hidden">
     <div class="absolute top-0 left-0 right-0 h-[2px] hero-stripe"></div>
     <div class="absolute top-0 left-0 w-[600px] h-[500px] bg-accent/8 rounded-full blur-[120px] pointer-events-none -translate-x-1/3 -translate-y-1/3"></div>
     <div class="absolute bottom-0 right-0 w-[400px] h-[300px] bg-teal/6 rounded-full blur-[100px] pointer-events-none translate-x-1/4 translate-y-1/4"></div>
     <div class="max-w-[1400px] mx-auto px-10 relative z-10">
-        <div class="inline-flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-8">
-            <i class="fas fa-book-open text-accent text-xs"></i>
-            <span class="text-gray-300 text-sm">Continuous Learning</span>
+        <div class="inline-flex items-center gap-2.5 bg-white border border-gray-200 rounded-full px-4 py-2 mb-8">
+            <i class="fas fa-book-open text-accent-deep text-xs"></i>
+            <span class="text-gray-700 text-sm">Continuous Learning</span>
         </div>
-        <h1 class="text-5xl font-extrabold text-gray-100 tracking-tight mb-5">Learning Hub</h1>
-        <p class="text-gray-400 text-lg max-w-2xl leading-relaxed mb-10">
+        <h1 class="text-5xl font-extrabold text-navy tracking-tight mb-5">Learning Hub</h1>
+        <p class="text-gray-600 text-lg max-w-2xl leading-relaxed mb-10">
             A structured view of my ongoing learning across Product Management, Cloud and Support Engineering, and professional skills — turning study into practice.
         </p>
         <!-- Stats -->
-        <div class="flex flex-wrap gap-8 pt-8 border-t border-white/10">
+        <div class="flex flex-wrap gap-8 pt-8 border-t border-gray-200">
             <div>
-                <div class="text-2xl font-bold text-gray-100">61</div>
+                <div class="text-2xl font-bold text-navy">61</div>
                 <div class="text-gray-500 text-sm mt-0.5">PM Topics</div>
             </div>
-            <div class="pl-8 border-l border-white/10">
-                <div class="text-2xl font-bold text-gray-100">15+</div>
+            <div class="pl-8 border-l border-gray-200">
+                <div class="text-2xl font-bold text-navy">15+</div>
                 <div class="text-gray-500 text-sm mt-0.5">Technical Topics</div>
             </div>
-            <div class="pl-8 border-l border-white/10">
-                <div class="text-2xl font-bold text-gray-100">35+</div>
+            <div class="pl-8 border-l border-gray-200">
+                <div class="text-2xl font-bold text-navy">35+</div>
                 <div class="text-gray-500 text-sm mt-0.5">Learning Guides</div>
             </div>
-            <div class="pl-8 border-l border-white/10">
-                <div class="text-2xl font-bold text-gray-100">12</div>
+            <div class="pl-8 border-l border-gray-200">
+                <div class="text-2xl font-bold text-navy">12</div>
                 <div class="text-gray-500 text-sm mt-0.5">Professional Templates</div>
             </div>
         </div>
@@ -716,13 +716,13 @@
                     <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
                         <h4 class="font-bold text-navy mb-3">Root Cause Analysis (5 Whys)</h4>
                         <p class="text-gray-600 text-sm mb-3">The 5 Whys technique traces a problem back to its root cause by asking "why" repeatedly until you reach a systemic issue, not just a symptom.</p>
-                        <div class="bg-navy rounded-xl p-4 text-sm space-y-2">
-                            <div class="text-gray-300"><span class="text-accent font-semibold">Problem:</span> Users cannot log in</div>
-                            <div class="text-gray-400 pl-3">Why? → Auth service returning 500 errors</div>
-                            <div class="text-gray-400 pl-6">Why? → Database connection pool exhausted</div>
-                            <div class="text-gray-400 pl-9">Why? → Query running full table scan</div>
-                            <div class="text-gray-400 pl-12">Why? → Index was dropped during last migration</div>
-                            <div class="text-green-400 pl-15 font-semibold">Root Cause: Migration script had no index validation step</div>
+                        <div class="bg-mint border border-accent/30 rounded-xl p-4 text-sm space-y-2">
+                            <div class="text-gray-700"><span class="text-accent-deep font-semibold">Problem:</span> Users cannot log in</div>
+                            <div class="text-gray-600 pl-3">Why? → Auth service returning 500 errors</div>
+                            <div class="text-gray-600 pl-6">Why? → Database connection pool exhausted</div>
+                            <div class="text-gray-600 pl-9">Why? → Query running full table scan</div>
+                            <div class="text-gray-600 pl-12">Why? → Index was dropped during last migration</div>
+                            <div class="text-green-700 pl-15 font-semibold">Root Cause: Migration script had no index validation step</div>
                         </div>
                     </div>
                 </div>
@@ -999,10 +999,10 @@ ORDER BY occurrences DESC;</code></pre>
 </div><!-- end max-w container -->
 
 <!-- ── FOOTER ── -->
-<footer class="bg-navy mt-16 py-8 border-t border-white/10">
+<footer class="bg-white mt-16 py-8 border-t border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 flex flex-wrap items-center justify-between gap-4">
-        <div class="text-gray-400 text-sm">Mohammad Rashad Nadeer Kutty — Learning Hub</div>
-        <a href="index.html" class="text-gray-400 hover:text-white text-sm transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Back to Portfolio</a>
+        <div class="text-gray-600 text-sm">Mohammad Rashad Nadeer Kutty — Learning Hub</div>
+        <a href="index.html" class="text-gray-600 hover:text-accent-deep text-sm transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Back to Portfolio</a>
     </div>
 </footer>
 
