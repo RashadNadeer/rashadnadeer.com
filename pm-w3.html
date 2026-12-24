@@ -8,22 +8,22 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config={theme:{extend:{colors:{navy:'#0C1220',accent:'#4F62F5',teal:'#0D9488',surface:'#EDF2F7',dark:'#111827',warm:'#FAFAF8'},fontFamily:{sans:['Inter','ui-sans-serif','system-ui','sans-serif']}}}}</script>
+    <script>tailwind.config={theme:{extend:{colors:{navy:'#0C1220',accent:{ DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' },teal:'#0D9488',surface:'#EDF2F7',dark:'#111827',warm:'#FAFAF8'},fontFamily:{sans:['Inter','ui-sans-serif','system-ui','sans-serif']}}}}</script>
     <style>
         html{scroll-behavior:smooth}body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
         ::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#EDF2F7}::-webkit-scrollbar-thumb{background:#CBD5E1;border-radius:8px}
-        ::selection{background:rgba(79,98,245,0.18);color:inherit}
+        ::selection{background:rgba(36,220,157,0.18);color:inherit}
         .day-panel{display:none}.day-panel.active{display:block}
         .day-pill{padding:.5rem 1.25rem;border-radius:9999px;font-size:.8rem;font-weight:600;border:2px solid #e2e8f0;color:#64748b;background:#fff;cursor:pointer;transition:all .2s}
-        .day-pill:hover{border-color:#4F62F5;color:#4F62F5}
-        .day-pill.active{background:#4F62F5;border-color:#4F62F5;color:#fff}
+        .day-pill:hover{border-color:#24DC9D;color:#0B7F59}
+        .day-pill.active{background:#24DC9D;border-color:#24DC9D;color:#fff}
         .day-pill.done{background:#f0fdf4;border-color:#86efac;color:#16a34a}
-        .day-pill.done.active{background:#4F62F5;border-color:#4F62F5;color:#fff}
+        .day-pill.done.active{background:#24DC9D;border-color:#24DC9D;color:#0C1220}
         .note-block{background:#fffbeb;border-left:4px solid #f59e0b;padding:1rem 1.25rem;border-radius:0 8px 8px 0;margin:1.25rem 0}
-        .verbatim-block{background:#f8faff;border-left:4px solid #4F62F5;padding:1.25rem 1.5rem;border-radius:0 10px 10px 0;margin:1.25rem 0}
+        .verbatim-block{background:#F2FBF7;border-left:4px solid #24DC9D;padding:1.25rem 1.5rem;border-radius:0 10px 10px 0;margin:1.25rem 0}
         .task-item{display:flex;align-items:flex-start;gap:.75rem;padding:1rem 1.25rem;background:#fff;border:1px solid #e2e8f0;border-radius:10px;margin-bottom:.75rem}
         .resource-card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem;margin-bottom:.75rem;transition:border-color .2s,box-shadow .2s}
-        .resource-card:hover{border-color:#4F62F5;box-shadow:0 4px 16px -4px rgba(79,98,245,.12)}
+        .resource-card:hover{border-color:#24DC9D;box-shadow:0 4px 16px -4px rgba(36,220,157,.12)}
         .content-body h2{font-size:1.4rem;font-weight:800;color:#0C1220;margin-top:2.5rem;margin-bottom:.75rem;padding-bottom:.5rem;border-bottom:2px solid #EDF2F7}
         .content-body h3{font-size:1.05rem;font-weight:700;color:#1e293b;margin-top:1.5rem;margin-bottom:.5rem}
         .content-body p{font-size:.95rem;line-height:1.85;color:#374151;margin-bottom:1rem}
@@ -53,7 +53,7 @@
         <a href="index.html" class="text-gray-200 font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
         <div class="flex items-center gap-6">
             <a href="learn.html" class="text-gray-400 hover:text-white text-sm font-medium transition-colors flex items-center gap-1.5"><i class="fas fa-arrow-left text-xs"></i> Learning Hub</a>
-            <a href="learn.html" class="bg-accent text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-indigo-600 transition-colors">PM Module</a>
+            <a href="learn.html" class="bg-accent text-navy text-sm font-semibold px-4 py-2 rounded-lg hover:bg-accent-hover transition-colors">PM Module</a>
         </div>
     </div>
 </nav>
@@ -81,7 +81,7 @@
             </div>
             <div class="flex gap-2 flex-shrink-0">
                 <a href="pm-w2.html" class="px-4 py-2 bg-white/10 hover:bg-white/20 text-gray-300 text-sm rounded-lg transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Week 2</a>
-                <a href="pm-w4.html" class="px-4 py-2 bg-accent hover:bg-indigo-500 text-white text-sm rounded-lg transition-colors flex items-center gap-2">Week 4 <i class="fas fa-arrow-right text-xs"></i></a>
+                <a href="pm-w4.html" class="px-4 py-2 bg-accent hover:bg-accent-hover text-navy text-sm rounded-lg transition-colors flex items-center gap-2">Week 4 <i class="fas fa-arrow-right text-xs"></i></a>
             </div>
         </div>
         <div class="flex flex-wrap gap-2" id="day-pills">
@@ -115,15 +115,15 @@
                     <div class="text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-3">Resources</div>
                     <div class="space-y-2">
                         <div class="flex items-start gap-2 text-xs text-gray-600">
-                            <i class="fas fa-book-open text-accent mt-0.5 flex-shrink-0 text-[10px]"></i>
+                            <i class="fas fa-book-open text-accent-deep mt-0.5 flex-shrink-0 text-[10px]"></i>
                             Ideation Techniques for PMs
                         </div>
                         <div class="flex items-start gap-2 text-xs text-gray-600">
-                            <i class="fas fa-book-open text-accent mt-0.5 flex-shrink-0 text-[10px]"></i>
+                            <i class="fas fa-book-open text-accent-deep mt-0.5 flex-shrink-0 text-[10px]"></i>
                             Decision Making Frameworks
                         </div>
                         <div class="flex items-start gap-2 text-xs text-gray-600">
-                            <i class="fas fa-book-open text-accent mt-0.5 flex-shrink-0 text-[10px]"></i>
+                            <i class="fas fa-book-open text-accent-deep mt-0.5 flex-shrink-0 text-[10px]"></i>
                             Product Design and Wireframing
                         </div>
                     </div>
@@ -165,7 +165,7 @@
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                     <div class="bg-accent/5 border-b border-gray-100 px-8 py-5 flex items-center justify-between">
                         <div>
-                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Day 1 — Monday</div>
+                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Day 1 — Monday</div>
                             <h2 class="text-xl font-extrabold text-navy">Company Background and Scenario</h2>
                         </div>
                         <span class="bg-green-50 text-green-600 text-xs font-bold px-3 py-1 rounded-full flex-shrink-0"><i class="fas fa-check mr-1"></i>Done</span>
@@ -178,7 +178,7 @@
 
                         <h2>Assignment Overview</h2>
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-3">From the Notes — Verbatim</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-3">From the Notes — Verbatim</div>
                             <div class="grid sm:grid-cols-3 gap-4 text-sm">
                                 <div>
                                     <div class="text-xs font-semibold text-gray-400 mb-1">Status</div>
@@ -189,7 +189,7 @@
                                     <div class="font-semibold text-navy">Week 3</div>
                                 </div>
                             </div>
-                            <div class="mt-4 pt-4 border-t border-indigo-100">
+                            <div class="mt-4 pt-4 border-t border-emerald-100">
                                 <div class="text-xs font-semibold text-gray-400 mb-1">Description</div>
                                 <p class="text-sm text-gray-700 m-0">In this assignment, you will work as a team to develop a comprehensive case study and solve a problem for a product using everything you have learned so far.</p>
                             </div>
@@ -197,13 +197,13 @@
 
                         <h2>Company Background</h2>
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-3">From the Notes — Verbatim</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-3">From the Notes — Verbatim</div>
                             <p class="text-gray-800 m-0">Farmako (farmako.in) is an Indian startup working in the health-tech space known for its rapid medicine delivery service, promising to deliver medications within 20 minutes.</p>
                         </div>
 
                         <h2>Scenario</h2>
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-3">From the Notes — Verbatim</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-3">From the Notes — Verbatim</div>
                             <p class="text-gray-800 m-0">Farmako has noticed a problem: many of its customers, especially those who need to take medicine regularly for long-term health issues, often forget to take their pills on time.</p>
                             <p class="text-gray-800 mt-3 m-0">When people don't take their medicine as they should, it can make their treatments less effective and might lead to health problems. Farmako thinks it can help solve this problem.</p>
                             <p class="text-gray-800 mt-3 m-0">As a Product Manager, your job is to create a new feature for Farmako's app that will help customers remember to take their medicine on time.</p>
@@ -212,14 +212,14 @@
                         <h2>What You Need to Produce</h2>
                         <div class="space-y-3 mt-4">
                             <div class="task-item">
-                                <div class="w-6 h-6 bg-accent/10 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5"><span class="text-accent text-xs font-bold">1</span></div>
+                                <div class="w-6 h-6 bg-accent/10 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5"><span class="text-accent-deep text-xs font-bold">1</span></div>
                                 <div>
                                     <div class="font-semibold text-navy text-sm">Case Study Deck or Document</div>
                                     <p class="text-gray-500 text-xs mt-0.5 m-0">Develop a case study presenting your MVP solution for a medication reminder and adherence tracking feature within Farmako's existing app.</p>
                                 </div>
                             </div>
                             <div class="task-item">
-                                <div class="w-6 h-6 bg-accent/10 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5"><span class="text-accent text-xs font-bold">2</span></div>
+                                <div class="w-6 h-6 bg-accent/10 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5"><span class="text-accent-deep text-xs font-bold">2</span></div>
                                 <div>
                                     <div class="font-semibold text-navy text-sm">7 Focus Areas</div>
                                     <p class="text-gray-500 text-xs mt-0.5 m-0">Business model, value proposition, user segment, user research, feature ideation, MVP definition, and product design — all covered in the case study.</p>
@@ -230,7 +230,7 @@
                     </div>
                 </div>
                 <div class="flex justify-end mt-6">
-                    <button onclick="showDay(2)" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 2 — Ideation Techniques <i class="fas fa-arrow-right text-xs"></i></button>
+                    <button onclick="showDay(2)" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 2 — Ideation Techniques <i class="fas fa-arrow-right text-xs"></i></button>
                 </div>
             </div>
 
@@ -239,7 +239,7 @@
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                     <div class="bg-accent/5 border-b border-gray-100 px-8 py-5 flex items-center justify-between">
                         <div>
-                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Day 2 — Tuesday</div>
+                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Day 2 — Tuesday</div>
                             <h2 class="text-xl font-extrabold text-navy">Study: Ideation Techniques and Decision Making</h2>
                         </div>
                         <span class="bg-green-50 text-green-600 text-xs font-bold px-3 py-1 rounded-full flex-shrink-0"><i class="fas fa-check mr-1"></i>Done</span>
@@ -247,7 +247,7 @@
                     <div class="p-8 content-body">
 
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-2">Self-Study Topic</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-2">Self-Study Topic</div>
                             <p class="text-navy font-bold text-base m-0">Ideation, Decision Making and Product Design</p>
                         </div>
 
@@ -299,8 +299,8 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-6">
-                    <button onclick="showDay(1)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 1</button>
-                    <button onclick="showDay(3)" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 3 — Product Design <i class="fas fa-arrow-right text-xs"></i></button>
+                    <button onclick="showDay(1)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 1</button>
+                    <button onclick="showDay(3)" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 3 — Product Design <i class="fas fa-arrow-right text-xs"></i></button>
                 </div>
             </div>
 
@@ -309,7 +309,7 @@
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                     <div class="bg-accent/5 border-b border-gray-100 px-8 py-5 flex items-center justify-between">
                         <div>
-                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Day 3 — Wednesday</div>
+                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Day 3 — Wednesday</div>
                             <h2 class="text-xl font-extrabold text-navy">Study: MVP Definition and Product Design</h2>
                         </div>
                         <span class="bg-green-50 text-green-600 text-xs font-bold px-3 py-1 rounded-full flex-shrink-0"><i class="fas fa-check mr-1"></i>Done</span>
@@ -317,7 +317,7 @@
                     <div class="p-8 content-body">
 
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-2">Self-Study Topic (continued)</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-2">Self-Study Topic (continued)</div>
                             <p class="text-navy font-bold text-sm m-0">Ideation, Decision Making and Product Design — MVP and Wireframing</p>
                         </div>
 
@@ -372,8 +372,8 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-6">
-                    <button onclick="showDay(2)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 2</button>
-                    <button onclick="showDay(4)" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 4 — Build the Case Study <i class="fas fa-arrow-right text-xs"></i></button>
+                    <button onclick="showDay(2)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 2</button>
+                    <button onclick="showDay(4)" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 4 — Build the Case Study <i class="fas fa-arrow-right text-xs"></i></button>
                 </div>
             </div>
 
@@ -382,7 +382,7 @@
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                     <div class="bg-accent/5 border-b border-gray-100 px-8 py-5 flex items-center justify-between">
                         <div>
-                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Day 4 — Thursday</div>
+                            <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Day 4 — Thursday</div>
                             <h2 class="text-xl font-extrabold text-navy">Assignment Work — Build the Case Study</h2>
                         </div>
                         <span class="bg-green-50 text-green-600 text-xs font-bold px-3 py-1 rounded-full flex-shrink-0"><i class="fas fa-check mr-1"></i>Done</span>
@@ -395,7 +395,7 @@
 
                         <h2>Your Task — From the Notes</h2>
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-3">From the Notes — Verbatim</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-3">From the Notes — Verbatim</div>
                             <p class="text-gray-800 font-semibold m-0">Develop a case study presenting your MVP solution for a medication reminder and adherence tracking feature within Farmako's existing app. You can submit the case study as a deck or a document.</p>
                             <p class="text-gray-800 mt-3 m-0">While working on this problem, focus on the following aspects:</p>
                             <ol class="mt-2 space-y-2 m-0">
@@ -426,8 +426,8 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-6">
-                    <button onclick="showDay(3)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 3</button>
-                    <button onclick="showDay(5)" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 5 — Finalise + Submit <i class="fas fa-arrow-right text-xs"></i></button>
+                    <button onclick="showDay(3)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 3</button>
+                    <button onclick="showDay(5)" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Day 5 — Finalise + Submit <i class="fas fa-arrow-right text-xs"></i></button>
                 </div>
             </div>
 
@@ -445,7 +445,7 @@
 
                         <h2>Full Task — From the Notes</h2>
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-3">From the Notes — Verbatim</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-3">From the Notes — Verbatim</div>
                             <p class="text-gray-800 font-semibold m-0">Develop a case study presenting your MVP solution for a medication reminder and adherence tracking feature within Farmako's existing app. You can submit the case study as a deck or a document.</p>
                             <p class="text-gray-800 mt-3 m-0">While working on this problem, focus on the following aspects:</p>
                             <ol class="mt-2 space-y-2">
@@ -461,7 +461,7 @@
 
                         <h2>Submission Guidelines — From the Notes</h2>
                         <div class="verbatim-block">
-                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-3">From the Notes — Verbatim</div>
+                            <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-3">From the Notes — Verbatim</div>
                             <ul class="space-y-2 m-0">
                                 <li class="text-gray-800">Use any platform like Notion, Google Doc, Canva, Figma or Google Slides. Share a public link to the doc as your submission.</li>
                                 <li class="text-gray-800">Utilize space efficiently with appropriate font sizes and layout optimization.</li>
@@ -487,7 +487,7 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-6">
-                    <button onclick="showDay(4)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 4</button>
+                    <button onclick="showDay(4)" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-600 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"><i class="fas fa-arrow-left text-xs"></i> Day 4</button>
                     <a href="pm-w4.html" class="flex items-center gap-2 bg-teal hover:bg-teal/90 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">Next: Week 4 <i class="fas fa-arrow-right text-xs"></i></a>
                 </div>
             </div>

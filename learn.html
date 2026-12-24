@@ -17,7 +17,7 @@
                 extend: {
                     colors: {
                         navy:   '#0C1220',
-                        accent: '#4F62F5',
+                        accent: { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' },
                         teal:   '#0D9488',
                         surface:'#EDF2F7',
                         dark:   '#111827',
@@ -35,14 +35,14 @@
         ::-webkit-scrollbar { width: 6px; }
         ::-webkit-scrollbar-track { background: #EDF2F7; }
         ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 8px; }
-        ::selection { background: rgba(79,98,245,0.18); color: inherit; }
+        ::selection { background: rgba(36,220,157,0.18); color: inherit; }
 
         /* Tab system */
         .tab-btn { transition: all 0.2s ease; }
         .tab-btn.active {
-            background: #4F62F5;
-            color: #fff;
-            box-shadow: 0 4px 14px rgba(79,98,245,0.25);
+            background: #24DC9D;
+            color: #0C1220;
+            box-shadow: 0 4px 14px rgba(36,220,157,0.25);
         }
         .tab-panel { display: none; }
         .tab-panel.active { display: block; }
@@ -65,23 +65,23 @@
             transition: all 0.18s ease;
             cursor: pointer;
         }
-        .play-link:hover { color: #4F62F5; border-left-color: #4F62F5; background: rgba(79,98,245,0.05); }
-        .play-link.active { color: #4F62F5; border-left-color: #4F62F5; background: rgba(79,98,245,0.07); font-weight: 600; }
+        .play-link:hover { color: #0B7F59; border-left-color: #24DC9D; background: rgba(36,220,157,0.05); }
+        .play-link.active { color: #0B7F59; border-left-color: #24DC9D; background: rgba(36,220,157,0.07); font-weight: 600; }
 
         .play-section { display: none; }
         .play-section.active { display: block; }
 
         /* Hero gradient stripe */
-        .hero-stripe { background: linear-gradient(90deg, transparent, #4F62F5 30%, #818CF8 60%, transparent); }
+        .hero-stripe { background: linear-gradient(90deg, transparent, #24DC9D 30%, #7BF0C6 60%, transparent); }
 
         /* Resource card hover */
         .res-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
-        .res-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px -8px rgba(79,98,245,0.13); }
+        .res-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px -8px rgba(36,220,157,0.13); }
 
         /* PM week panel */
         .pm-week-panel.hidden { display: none; }
         .pm-week-tab { transition: all 0.2s ease; }
-        .pm-week-tab.active-week { background: #4F62F5; color: #fff; border-color: #4F62F5; }
+        .pm-week-tab.active-week { background: #24DC9D; color: #0C1220; border-color: #24DC9D; }
     </style>
 
     <!-- Google Analytics -->
@@ -106,7 +106,7 @@
             <a href="index.html#about"           class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">About</a>
             <a href="index.html#experience"      class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">Experience</a>
             <a href="index.html#certifications"  class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">Certifications</a>
-            <a href="learn.html" class="bg-accent text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-indigo-600 transition-colors">Learning Hub</a>
+            <a href="learn.html" class="bg-accent text-navy text-sm font-semibold px-4 py-2 rounded-lg hover:bg-accent-hover transition-colors">Learning Hub</a>
             <a href="index.html#contact" class="border border-white/20 text-gray-300 hover:border-accent hover:text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors hidden md:block">Contact</a>
         </div>
     </div>
@@ -179,10 +179,10 @@
         <h2 class="text-3xl font-extrabold text-navy mb-2">Product Management</h2>
         <p class="text-gray-500 max-w-2xl text-[15px]">An 8-week structured learning programme covering PM fundamentals, user research, product design, growth, metrics, tech, and roadmapping — built from real course notes and applied to live products.</p>
         <div class="flex flex-wrap items-center gap-3 mt-4">
-            <span class="bg-accent/10 text-accent text-xs font-semibold px-3 py-1 rounded-full">8 Modules</span>
-            <span class="bg-accent/10 text-accent text-xs font-semibold px-3 py-1 rounded-full">61 Topics</span>
+            <span class="bg-accent/10 text-accent-deep text-xs font-semibold px-3 py-1 rounded-full">8 Modules</span>
+            <span class="bg-accent/10 text-accent-deep text-xs font-semibold px-3 py-1 rounded-full">61 Topics</span>
             <span class="bg-surface text-gray-500 text-xs font-semibold px-3 py-1 rounded-full border border-gray-200">Self-paced</span>
-            <a href="pm-learning.html" class="inline-flex items-center gap-2 bg-accent text-white text-xs font-bold px-4 py-1.5 rounded-full hover:bg-accent/90 transition-all shadow-sm">
+            <a href="pm-learning.html" class="inline-flex items-center gap-2 bg-accent text-navy text-xs font-bold px-4 py-1.5 rounded-full hover:bg-accent/90 transition-all shadow-sm">
                 <i class="fas fa-graduation-cap"></i> Open Module
             </a>
         </div>
@@ -195,15 +195,15 @@
         <a href="pm-w0.html" class="group bg-white rounded-2xl border border-gray-100 shadow-sm p-5 flex flex-col hover:border-accent/40 hover:shadow-md transition-all no-underline">
             <div class="flex items-center gap-3 mb-3">
                 <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <i class="fas fa-seedling text-accent text-xs"></i>
+                    <i class="fas fa-seedling text-accent-deep text-xs"></i>
                 </div>
                 <span class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Foundations</span>
             </div>
-            <div class="font-bold text-navy text-sm mb-1.5 group-hover:text-accent transition-colors">PM Foundations</div>
+            <div class="font-bold text-navy text-sm mb-1.5 group-hover:text-accent-deep transition-colors">PM Foundations</div>
             <p class="text-xs text-gray-500 leading-relaxed flex-1">What is a PM, responsibilities, role types, myths, and the product life cycle.</p>
             <div class="mt-3 pt-3 border-t border-gray-100 flex items-center justify-between">
                 <span class="text-[11px] text-gray-400">6 topics</span>
-                <span class="text-[10px] font-bold text-accent uppercase tracking-wide opacity-0 group-hover:opacity-100 transition-opacity">Open →</span>
+                <span class="text-[10px] font-bold text-accent-deep uppercase tracking-wide opacity-0 group-hover:opacity-100 transition-opacity">Open →</span>
             </div>
         </a>
 
@@ -275,15 +275,15 @@
         <a href="pm-w5.html" class="group bg-white rounded-2xl border border-gray-100 shadow-sm p-5 flex flex-col hover:border-accent/40 hover:shadow-md transition-all no-underline">
             <div class="flex items-center gap-3 mb-3">
                 <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <span class="text-[10px] font-bold text-accent">W5</span>
+                    <span class="text-[10px] font-bold text-accent-deep">W5</span>
                 </div>
                 <span class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Metrics</span>
             </div>
-            <div class="font-bold text-navy text-sm mb-1.5 group-hover:text-accent transition-colors">Metrics & Analytics</div>
+            <div class="font-bold text-navy text-sm mb-1.5 group-hover:text-accent-deep transition-colors">Metrics & Analytics</div>
             <p class="text-xs text-gray-500 leading-relaxed flex-1">North Star metrics, cohort analysis, funnels, A/B testing, events design, and root cause analysis.</p>
             <div class="mt-3 pt-3 border-t border-gray-100 flex items-center justify-between">
                 <span class="text-[11px] text-gray-400">8 topics</span>
-                <span class="text-[10px] font-bold text-accent uppercase tracking-wide opacity-0 group-hover:opacity-100 transition-opacity">Open →</span>
+                <span class="text-[10px] font-bold text-accent-deep uppercase tracking-wide opacity-0 group-hover:opacity-100 transition-opacity">Open →</span>
             </div>
         </a>
 
@@ -311,7 +311,7 @@
                 </div>
                 <span class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Roadmap</span>
             </div>
-            <div class="font-bold text-navy text-sm mb-1.5 group-hover:text-accent transition-colors">Product Roadmap</div>
+            <div class="font-bold text-navy text-sm mb-1.5 group-hover:text-accent-deep transition-colors">Product Roadmap</div>
             <p class="text-xs text-gray-500 leading-relaxed flex-1">OKRs, prioritisation, stakeholder management, customer feedback, PRDs, and roadmapping.</p>
             <div class="mt-3 pt-3 border-t border-gray-100 flex items-center justify-between">
                 <span class="text-[11px] text-gray-400">6 topics</span>
@@ -605,7 +605,7 @@
             <!-- Cloud and AWS -->
             <div id="ps-cloud" class="play-section active">
                 <div class="mb-6">
-                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent text-xs font-semibold px-3 py-1 rounded-full mb-3"><i class="fas fa-cloud text-[10px]"></i> Cloud and AWS</span>
+                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent-deep text-xs font-semibold px-3 py-1 rounded-full mb-3"><i class="fas fa-cloud text-[10px]"></i> Cloud and AWS</span>
                     <h3 class="text-2xl font-extrabold text-navy mb-2">Cloud and AWS Fundamentals</h3>
                     <p class="text-gray-500 text-sm">Core AWS services, the shared responsibility model, and how cloud infrastructure underpins modern enterprise platforms.</p>
                     <a href="aws-learning.html" class="mt-3 inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-lg text-white transition-all" style="background:#EA580C">
@@ -629,7 +629,7 @@
                         <p class="text-gray-600 text-sm leading-relaxed mb-4">AWS manages security <strong>of</strong> the cloud (physical hardware, data centres, hypervisor layer). Customers manage security <strong>in</strong> the cloud (OS patching, application security, data encryption, IAM configuration).</p>
                         <div class="grid md:grid-cols-2 gap-4">
                             <div class="bg-blue-50 rounded-xl p-4"><div class="font-semibold text-blue-800 text-xs mb-2">AWS Responsibility</div><ul class="text-xs text-blue-700 space-y-1"><li>Physical data centre security</li><li>Hardware maintenance and replacement</li><li>Hypervisor and virtualisation layer</li><li>Managed service availability (RDS, Lambda)</li></ul></div>
-                            <div class="bg-accent/5 rounded-xl p-4"><div class="font-semibold text-accent text-xs mb-2">Customer Responsibility</div><ul class="text-xs text-gray-600 space-y-1"><li>OS patching on EC2 instances</li><li>Application security and access controls</li><li>Encryption of data at rest and in transit</li><li>IAM policies and least-privilege access</li></ul></div>
+                            <div class="bg-accent/5 rounded-xl p-4"><div class="font-semibold text-accent-deep text-xs mb-2">Customer Responsibility</div><ul class="text-xs text-gray-600 space-y-1"><li>OS patching on EC2 instances</li><li>Application security and access controls</li><li>Encryption of data at rest and in transit</li><li>IAM policies and least-privilege access</li></ul></div>
                         </div>
                     </div>
                 </div>
@@ -650,9 +650,9 @@
                         <h4 class="font-bold text-navy mb-3">CI/CD Pipeline Overview</h4>
                         <p class="text-gray-600 text-sm leading-relaxed mb-4">Continuous Integration (CI) automates code integration and testing. Continuous Delivery (CD) automates deployment to environments. Together they compress the time between a developer writing code and that code running in production.</p>
                         <div class="space-y-3">
-                            <div class="flex items-start gap-3 bg-surface rounded-xl p-4"><div class="w-7 h-7 bg-accent rounded-lg flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">1</div><div><div class="font-semibold text-navy text-xs mb-1">Code Commit and Build</div><p class="text-xs text-gray-500">Developer pushes to version control (Git). CI server triggers automated build — compiles code, resolves dependencies, creates a deployable artifact (Docker image, JAR, ZIP).</p></div></div>
-                            <div class="flex items-start gap-3 bg-surface rounded-xl p-4"><div class="w-7 h-7 bg-accent rounded-lg flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">2</div><div><div class="font-semibold text-navy text-xs mb-1">Automated Testing</div><p class="text-xs text-gray-500">Unit tests, integration tests, and security scans run automatically. If any test fails, the pipeline stops — preventing broken code from progressing to deployment.</p></div></div>
-                            <div class="flex items-start gap-3 bg-surface rounded-xl p-4"><div class="w-7 h-7 bg-accent rounded-lg flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">3</div><div><div class="font-semibold text-navy text-xs mb-1">Environment Promotion</div><p class="text-xs text-gray-500">Artifact is deployed to Dev → QA → Staging → Production. Each stage has approval gates and environment-specific configuration (different DB endpoints, feature flags, logging levels).</p></div></div>
+                            <div class="flex items-start gap-3 bg-surface rounded-xl p-4"><div class="w-7 h-7 bg-accent rounded-lg flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">1</div><div><div class="font-semibold text-navy text-xs mb-1">Code Commit and Build</div><p class="text-xs text-gray-500">Developer pushes to version control (Git). CI server triggers automated build — compiles code, resolves dependencies, creates a deployable artifact (Docker image, JAR, ZIP).</p></div></div>
+                            <div class="flex items-start gap-3 bg-surface rounded-xl p-4"><div class="w-7 h-7 bg-accent rounded-lg flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">2</div><div><div class="font-semibold text-navy text-xs mb-1">Automated Testing</div><p class="text-xs text-gray-500">Unit tests, integration tests, and security scans run automatically. If any test fails, the pipeline stops — preventing broken code from progressing to deployment.</p></div></div>
+                            <div class="flex items-start gap-3 bg-surface rounded-xl p-4"><div class="w-7 h-7 bg-accent rounded-lg flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">3</div><div><div class="font-semibold text-navy text-xs mb-1">Environment Promotion</div><p class="text-xs text-gray-500">Artifact is deployed to Dev → QA → Staging → Production. Each stage has approval gates and environment-specific configuration (different DB endpoints, feature flags, logging levels).</p></div></div>
                             <div class="flex items-start gap-3 bg-surface rounded-xl p-4"><div class="w-7 h-7 bg-teal rounded-lg flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">4</div><div><div class="font-semibold text-navy text-xs mb-1">Production Release</div><p class="text-xs text-gray-500">Deployment to production using a controlled strategy. Monitoring is triggered post-deploy to catch regressions. Rollback plan is pre-defined before any release goes live.</p></div></div>
                         </div>
                     </div>
@@ -670,7 +670,7 @@
             <!-- Monitoring -->
             <div id="ps-monitor" class="play-section">
                 <div class="mb-6">
-                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent text-xs font-semibold px-3 py-1 rounded-full mb-3"><i class="fas fa-eye text-[10px]"></i> Monitoring</span>
+                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent-deep text-xs font-semibold px-3 py-1 rounded-full mb-3"><i class="fas fa-eye text-[10px]"></i> Monitoring</span>
                     <h3 class="text-2xl font-extrabold text-navy mb-2">Monitoring and Observability</h3>
                     <p class="text-gray-500 text-sm">Logs, metrics, and alerts — the three pillars of observability that enable proactive support and fast incident response.</p>
                 </div>
@@ -731,7 +731,7 @@
             <!-- SQL for Support -->
             <div id="ps-sql" class="play-section">
                 <div class="mb-6">
-                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent text-xs font-semibold px-3 py-1 rounded-full mb-3"><i class="fas fa-database text-[10px]"></i> SQL</span>
+                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent-deep text-xs font-semibold px-3 py-1 rounded-full mb-3"><i class="fas fa-database text-[10px]"></i> SQL</span>
                     <h3 class="text-2xl font-extrabold text-navy mb-2">SQL for Support Engineers</h3>
                     <p class="text-gray-500 text-sm">Using SQL to quickly diagnose data issues, investigate customer problems, and validate system state without waiting for an analyst.</p>
                     <a href="sql-learning.html" class="mt-3 inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-lg text-white transition-all" style="background:#0F766E">
@@ -783,11 +783,11 @@ ORDER BY occurrences DESC;</code></pre>
                     <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
                         <h4 class="font-bold text-navy mb-4">The DETECT Framework</h4>
                         <div class="space-y-3">
-                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent text-lg w-6 flex-shrink-0">D</div><div><div class="font-semibold text-navy text-sm">Define the Problem</div><p class="text-xs text-gray-500 mt-0.5">Gather facts: what is broken, who is affected, when did it start, what changed recently? Separate symptoms from the actual failure.</p></div></div>
-                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent text-lg w-6 flex-shrink-0">E</div><div><div class="font-semibold text-navy text-sm">Examine the Scope</div><p class="text-xs text-gray-500 mt-0.5">Is it one user or all users? One region or global? One feature or the entire platform? Scope narrows the search space dramatically.</p></div></div>
-                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent text-lg w-6 flex-shrink-0">T</div><div><div class="font-semibold text-navy text-sm">Trace the Flow</div><p class="text-xs text-gray-500 mt-0.5">Follow the request path end-to-end: browser → CDN → load balancer → application server → database. Check logs and metrics at each layer.</p></div></div>
-                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent text-lg w-6 flex-shrink-0">E</div><div><div class="font-semibold text-navy text-sm">Evaluate Hypotheses</div><p class="text-xs text-gray-500 mt-0.5">List the most likely causes. Prioritise by probability and ease of testing. Test the most likely cause first — check recent deployments, configuration changes, and data anomalies.</p></div></div>
-                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent text-lg w-6 flex-shrink-0">C</div><div><div class="font-semibold text-navy text-sm">Contain and Fix</div><p class="text-xs text-gray-500 mt-0.5">Apply a fix or workaround. Test in a non-production environment first if time allows. Validate that the fix resolves the issue and does not create a new one.</p></div></div>
+                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent-deep text-lg w-6 flex-shrink-0">D</div><div><div class="font-semibold text-navy text-sm">Define the Problem</div><p class="text-xs text-gray-500 mt-0.5">Gather facts: what is broken, who is affected, when did it start, what changed recently? Separate symptoms from the actual failure.</p></div></div>
+                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent-deep text-lg w-6 flex-shrink-0">E</div><div><div class="font-semibold text-navy text-sm">Examine the Scope</div><p class="text-xs text-gray-500 mt-0.5">Is it one user or all users? One region or global? One feature or the entire platform? Scope narrows the search space dramatically.</p></div></div>
+                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent-deep text-lg w-6 flex-shrink-0">T</div><div><div class="font-semibold text-navy text-sm">Trace the Flow</div><p class="text-xs text-gray-500 mt-0.5">Follow the request path end-to-end: browser → CDN → load balancer → application server → database. Check logs and metrics at each layer.</p></div></div>
+                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent-deep text-lg w-6 flex-shrink-0">E</div><div><div class="font-semibold text-navy text-sm">Evaluate Hypotheses</div><p class="text-xs text-gray-500 mt-0.5">List the most likely causes. Prioritise by probability and ease of testing. Test the most likely cause first — check recent deployments, configuration changes, and data anomalies.</p></div></div>
+                            <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-accent-deep text-lg w-6 flex-shrink-0">C</div><div><div class="font-semibold text-navy text-sm">Contain and Fix</div><p class="text-xs text-gray-500 mt-0.5">Apply a fix or workaround. Test in a non-production environment first if time allows. Validate that the fix resolves the issue and does not create a new one.</p></div></div>
                             <div class="flex gap-4 bg-surface rounded-xl p-4"><div class="font-extrabold text-teal text-lg w-6 flex-shrink-0">T</div><div><div class="font-semibold text-navy text-sm">Track and Document</div><p class="text-xs text-gray-500 mt-0.5">Record the timeline, root cause, and resolution in the ticket or incident record. Add to the runbook. Share learnings with the team so the same issue is resolved faster next time.</p></div></div>
                         </div>
                     </div>
@@ -837,24 +837,24 @@ ORDER BY occurrences DESC;</code></pre>
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
 
             <a href="pm-learning.html" class="res-card group bg-white rounded-xl border border-gray-100 shadow-sm p-5 flex flex-col gap-2 no-underline hover:border-accent/40 hover:shadow-md transition-all">
-                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-lightbulb text-accent text-xs"></i></div>
-                <div class="font-semibold text-navy text-sm group-hover:text-accent transition-colors">Product Management</div>
+                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-lightbulb text-accent-deep text-xs"></i></div>
+                <div class="font-semibold text-navy text-sm group-hover:text-accent-deep transition-colors">Product Management</div>
                 <p class="text-gray-500 text-xs flex-1">8 modules · 61 topics — PM foundations, user research, ideation, growth, metrics, roadmapping.</p>
-                <span class="text-[10px] font-bold text-accent uppercase tracking-wide">Open module →</span>
+                <span class="text-[10px] font-bold text-accent-deep uppercase tracking-wide">Open module →</span>
             </a>
 
             <a href="ba-learning.html" class="res-card group bg-white rounded-xl border border-gray-100 shadow-sm p-5 flex flex-col gap-2 no-underline hover:border-accent/40 hover:shadow-md transition-all">
-                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-briefcase text-accent text-xs"></i></div>
-                <div class="font-semibold text-navy text-sm group-hover:text-accent transition-colors">Business Analysis</div>
+                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-briefcase text-accent-deep text-xs"></i></div>
+                <div class="font-semibold text-navy text-sm group-hover:text-accent-deep transition-colors">Business Analysis</div>
                 <p class="text-gray-500 text-xs flex-1">Requirements elicitation, stakeholder mapping, use cases, and BA documentation standards.</p>
-                <span class="text-[10px] font-bold text-accent uppercase tracking-wide">Open module →</span>
+                <span class="text-[10px] font-bold text-accent-deep uppercase tracking-wide">Open module →</span>
             </a>
 
             <a href="agile-learning.html" class="res-card group bg-white rounded-xl border border-gray-100 shadow-sm p-5 flex flex-col gap-2 no-underline hover:border-accent/40 hover:shadow-md transition-all">
-                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-sync-alt text-accent text-xs"></i></div>
-                <div class="font-semibold text-navy text-sm group-hover:text-accent transition-colors">Agile &amp; Scrum</div>
+                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-sync-alt text-accent-deep text-xs"></i></div>
+                <div class="font-semibold text-navy text-sm group-hover:text-accent-deep transition-colors">Agile &amp; Scrum</div>
                 <p class="text-gray-500 text-xs flex-1">Sprint ceremonies, backlog management, story pointing, velocity tracking, and retrospectives.</p>
-                <span class="text-[10px] font-bold text-accent uppercase tracking-wide">Open module →</span>
+                <span class="text-[10px] font-bold text-accent-deep uppercase tracking-wide">Open module →</span>
             </a>
 
             <a href="aws-learning.html" class="res-card group bg-white rounded-xl border border-gray-100 shadow-sm p-5 flex flex-col gap-2 no-underline hover:border-orange-300 hover:shadow-md transition-all">
@@ -914,10 +914,10 @@ ORDER BY occurrences DESC;</code></pre>
             </a>
 
             <a href="okr-learning.html" class="res-card group bg-white rounded-xl border border-gray-100 shadow-sm p-5 flex flex-col gap-2 no-underline hover:border-accent/40 hover:shadow-md transition-all">
-                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-bullseye text-accent text-xs"></i></div>
-                <div class="font-semibold text-navy text-sm group-hover:text-accent transition-colors">OKRs</div>
+                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center"><i class="fas fa-bullseye text-accent-deep text-xs"></i></div>
+                <div class="font-semibold text-navy text-sm group-hover:text-accent-deep transition-colors">OKRs</div>
                 <p class="text-gray-500 text-xs flex-1">Setting and tracking Objectives and Key Results — strategy, alignment, and scoring.</p>
-                <span class="text-[10px] font-bold text-accent uppercase tracking-wide">Open module →</span>
+                <span class="text-[10px] font-bold text-accent-deep uppercase tracking-wide">Open module →</span>
             </a>
 
         </div>
@@ -1019,14 +1019,14 @@ ORDER BY occurrences DESC;</code></pre>
     function switchPMWeek(week) {
         document.querySelectorAll('.pm-week-panel').forEach(p => p.classList.add('hidden'));
         document.querySelectorAll('.pm-week-tab').forEach(b => {
-            b.classList.remove('active-week', 'bg-accent', 'text-white', 'border-accent');
+            b.classList.remove('active-week', 'bg-accent', 'text-navy', 'border-accent');
             b.classList.add('border-gray-200', 'text-gray-600');
         });
         const panel = document.getElementById('pmweek-' + week);
         const btn   = document.getElementById('pmtab-' + week);
         if (panel) panel.classList.remove('hidden');
         if (btn) {
-            btn.classList.add('active-week', 'bg-accent', 'text-white', 'border-accent');
+            btn.classList.add('active-week', 'bg-accent', 'text-navy', 'border-accent');
             btn.classList.remove('border-gray-200', 'text-gray-600');
         }
     }
@@ -1034,7 +1034,7 @@ ORDER BY occurrences DESC;</code></pre>
     document.addEventListener('DOMContentLoaded', () => {
         const first = document.getElementById('pmtab-w0');
         if (first) {
-            first.classList.add('bg-accent', 'text-white', 'border-accent');
+            first.classList.add('bg-accent', 'text-navy', 'border-accent');
             first.classList.remove('border-gray-200', 'text-gray-600');
         }
     });
