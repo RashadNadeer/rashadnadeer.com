@@ -137,6 +137,10 @@
         .stagger > *:nth-child(3) { transition-delay: 160ms; }
         .stagger > *:nth-child(4) { transition-delay: 240ms; }
 
+        /* Contact form: fields that failed validation */
+        #contact-form [aria-invalid="true"] { border-color: #f87171; }
+        #contact-form [aria-invalid="true"]:focus { box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.35); }
+
         /* Nav underline animation */
         .nav-link {
             position: relative;
@@ -1205,18 +1209,20 @@
                     <div class="grid sm:grid-cols-2 gap-5">
                         <div>
                             <label for="cf-name" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Full Name</label>
-                            <input type="text" id="cf-name" required placeholder="John Smith"
+                            <input type="text" id="cf-name" required aria-describedby="cf-name-error" placeholder="John Smith"
                                 class="w-full bg-white/5 border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-white placeholder-gray-600 text-sm outline-none transition-colors" />
+                            <p id="cf-name-error" class="hidden mt-2 text-red-400 text-xs"></p>
                         </div>
                         <div>
                             <label for="cf-email" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Email Address</label>
-                            <input type="email" id="cf-email" required placeholder="john@company.com"
+                            <input type="email" id="cf-email" required aria-describedby="cf-email-error" placeholder="john@company.com"
                                 class="w-full bg-white/5 border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-white placeholder-gray-600 text-sm outline-none transition-colors" />
+                            <p id="cf-email-error" class="hidden mt-2 text-red-400 text-xs"></p>
                         </div>
                     </div>
                     <div>
                         <label for="cf-subject" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Subject</label>
-                        <select id="cf-subject" required
+                        <select id="cf-subject" required aria-describedby="cf-subject-error"
                             class="w-full bg-navy border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-sm outline-none transition-colors"
                             style="color: #9ca3af;">
                             <option value="" disabled selected style="color:#6b7280">Select a subject</option>
@@ -1225,12 +1231,14 @@
                             <option value="Collaboration"        style="color:#f9fafb">Collaboration</option>
                             <option value="General Enquiry"      style="color:#f9fafb">General Enquiry</option>
                         </select>
+                        <p id="cf-subject-error" class="hidden mt-2 text-red-400 text-xs"></p>
                     </div>
                     <div>
                         <label for="cf-message" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Message</label>
-                        <textarea id="cf-message" required rows="5"
+                        <textarea id="cf-message" required aria-describedby="cf-message-error" rows="5"
                             placeholder="Tell me about the opportunity or what you'd like to discuss..."
                             class="w-full bg-white/5 border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-white placeholder-gray-600 text-sm outline-none transition-colors resize-none"></textarea>
+                        <p id="cf-message-error" class="hidden mt-2 text-red-400 text-xs"></p>
                     </div>
                     <button type="submit" id="submit-btn"
                         class="w-full bg-accent hover:bg-blue-700 disabled:opacity-60 disabled:cursor-not-allowed text-white py-3.5 rounded-xl font-bold text-sm transition-all duration-200 hover:shadow-xl hover:shadow-accent/20 flex items-center justify-center gap-2">
@@ -1333,15 +1341,52 @@
     const successMsg = document.getElementById('form-success');
     const errorMsg   = document.getElementById('form-error');
 
+    // Each check returns the message to show, or '' when the field is fine.
+    const FIELD_CHECKS = {
+        'cf-name':    (el) => el.value.trim() ? '' : 'Please enter your full name.',
+        'cf-email':   (el) => {
+            const value = el.value.trim();
+            if (!value) return 'Please enter your email address.';
+            const valid = !el.validity.typeMismatch && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+            return valid ? '' : 'Please enter a valid email address, like john@company.com.';
+        },
+        'cf-subject': (el) => el.value ? '' : 'Please select a subject.',
+        'cf-message': (el) => el.value.trim() ? '' : 'Please enter a message.',
+    };
+
+    function validateField(el) {
+        const message = FIELD_CHECKS[el.id](el);
+        const errorEl = document.getElementById(`${el.id}-error`);
+        errorEl.textContent = message;
+        errorEl.classList.toggle('hidden', !message);
+        if (message) el.setAttribute('aria-invalid', 'true');
+        else el.removeAttribute('aria-invalid');
+        return !message;
+    }
+
+    const formFields = Object.keys(FIELD_CHECKS).map((id) => document.getElementById(id));
+
+    // Once a field is marked invalid, update its message as the visitor corrects it.
+    formFields.forEach((el) => el.addEventListener('input', () => {
+        if (el.hasAttribute('aria-invalid')) validateField(el);
+    }));
+
     form.addEventListener('submit', async (e) => {
         e.preventDefault();
 
-        // Basic validation
+        // Show every problem at once and move focus to the first one
+        const invalidFields = formFields.filter((el) => !validateField(el));
+        if (invalidFields.length) {
+            successMsg.classList.add('hidden');
+            errorMsg.classList.add('hidden');
+            invalidFields[0].focus();
+            return;
+        }
+
         const name    = document.getElementById('cf-name').value.trim();
         const email   = document.getElementById('cf-email').value.trim();
         const subject = document.getElementById('cf-subject').value;
         const message = document.getElementById('cf-message').value.trim();
-        if (!name || !email || !subject || !message) return;
 
         // Loading state
         submitBtn.disabled = true;
