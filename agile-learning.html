@@ -97,6 +97,7 @@
             #state-topics, #state-notes { padding:20px; }
         }
     </style>
+    <link rel="stylesheet" href="assets/learning-menu.css" />
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9TV27KZBRD"></script>
@@ -179,7 +180,7 @@
                         <i class="fas fa-repeat text-2xl" style="color:#0D9488"></i>
                     </div>
                     <h2 class="text-2xl font-bold text-navy mb-3">Agile &amp; Product Owner</h2>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module from the sidebar to read detailed notes — from Agile foundations to CSPO, CSM, Kanban and prioritization.</p>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module<span class="sidebar-hint"> from the sidebar</span> to read detailed notes — from Agile foundations to CSPO, CSM, Kanban and prioritization.</p>
                     <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-400">
                         <span class="bg-surface px-3 py-1 rounded-full">5 Modules</span>
                         <span class="bg-surface px-3 py-1 rounded-full">48 Topics</span>
@@ -1038,5 +1039,6 @@ function showNotes(id, idx) {
         '<div class="mt-10 pt-6 border-t border-gray-200"><div class="back-btn" onclick="showTopics(' + id + ')"><i class="fas fa-arrow-left text-xs"></i> Back to Topics</div></div>';
 }
 </script>
+<script src="assets/learning-menu.js"></script>
 </body>
 </html>

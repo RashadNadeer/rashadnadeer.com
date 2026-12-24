@@ -63,6 +63,7 @@
         .section-sep { border:none; border-top:2px solid #EDF2F7; margin:2rem 0; }
         @media(max-width:768px) { #sidebar { display:none; } #state-topics, #state-notes { padding:20px; } }
     </style>
+    <link rel="stylesheet" href="assets/learning-menu.css" />
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9TV27KZBRD"></script>
@@ -150,7 +151,7 @@
                         <i class="fas fa-layer-group text-2xl" style="color:#7C3AED"></i>
                     </div>
                     <h2 class="text-2xl font-bold text-navy mb-3">UX/UI Design Fundamentals</h2>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module from the sidebar to explore detailed notes — from UX foundations and user research through information architecture, wireframing, visual design principles, and design systems.</p>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module<span class="sidebar-hint"> from the sidebar</span> to explore detailed notes — from UX foundations and user research through information architecture, wireframing, visual design principles, and design systems.</p>
                     <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-400">
                         <span class="bg-surface px-3 py-1 rounded-full">6 Modules</span>
                         <span class="bg-surface px-3 py-1 rounded-full">13 Topics</span>
@@ -500,5 +501,6 @@ function showNotes(id, idx) {
         '<div class="mt-10 pt-6 border-t border-gray-200"><div class="back-btn" onclick="showTopics(' + id + ')"><i class="fas fa-arrow-left text-xs"></i> Back to Topics</div></div>';
 }
 </script>
+<script src="assets/learning-menu.js"></script>
 </body>
 </html>

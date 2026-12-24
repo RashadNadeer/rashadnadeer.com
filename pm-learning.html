@@ -101,10 +101,10 @@
 
         @media (max-width: 768px) {
             #sidebar { width: 100%; min-width: unset; display: none; }
-            #sidebar.mobile-open { display: flex; position: fixed; top: 52px; left: 0; right: 0; bottom: 0; z-index: 40; }
             #state-topics, #state-notes { padding: 20px; }
         }
     </style>
+    <link rel="stylesheet" href="assets/learning-menu.css" />
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9TV27KZBRD"></script>
@@ -208,7 +208,7 @@
                         <i class="fas fa-graduation-cap text-accent-deep text-2xl"></i>
                     </div>
                     <h2 class="text-2xl font-bold text-navy mb-3">PM Learning Module</h2>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module from the left sidebar to explore topics and read detailed notes on each concept.</p>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module<span class="sidebar-hint"> from the left sidebar</span> to explore topics and read detailed notes on each concept.</p>
                     <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-400">
                         <span class="bg-surface px-3 py-1 rounded-full">8 Modules</span>
                         <span class="bg-surface px-3 py-1 rounded-full">61 Topics</span>
@@ -3661,5 +3661,6 @@ function handleHash() {
 window.addEventListener('hashchange', handleHash);
 handleHash();
 </script>
+<script src="assets/learning-menu.js"></script>
 </body>
 </html>
