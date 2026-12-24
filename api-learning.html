@@ -82,6 +82,7 @@
         .section-sep { border:none; border-top:2px solid #EDF2F7; margin:2rem 0; }
         @media(max-width:768px) { #sidebar { display:none; } #state-topics, #state-notes { padding:20px; } }
     </style>
+    <link rel="stylesheet" href="assets/learning-menu.css" />
 </head>
 <body>
     <header class="bg-navy border-b border-white/10 py-3 px-6 flex items-center justify-between sticky top-0 z-50" style="height:52px">
@@ -161,7 +162,7 @@
                         <i class="fas fa-plug text-2xl" style="color:#D97706"></i>
                     </div>
                     <h2 class="text-2xl font-bold text-navy mb-3">API Fundamentals</h2>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module from the sidebar to explore detailed notes — from API fundamentals and HTTP anatomy through REST constraints, OAuth 2.0, JWT, API design best practices, Postman testing, and GraphQL vs gRPC comparisons.</p>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Select a module<span class="sidebar-hint"> from the sidebar</span> to explore detailed notes — from API fundamentals and HTTP anatomy through REST constraints, OAuth 2.0, JWT, API design best practices, Postman testing, and GraphQL vs gRPC comparisons.</p>
                     <div class="flex flex-wrap gap-2 justify-center text-xs text-gray-400">
                         <span class="bg-surface px-3 py-1 rounded-full">7 Modules</span>
                         <span class="bg-surface px-3 py-1 rounded-full">15 Topics</span>
@@ -574,5 +575,6 @@ function showNotes(id, idx) {
         '<div class="mt-10 pt-6 border-t border-gray-200"><div class="back-btn" onclick="showTopics(' + id + ')"><i class="fas fa-arrow-left text-xs"></i> Back to Topics</div></div>';
 }
 </script>
+<script src="assets/learning-menu.js"></script>
 </body>
 </html>
