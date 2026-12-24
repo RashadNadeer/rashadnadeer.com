@@ -230,9 +230,14 @@
         select option { background: #0C1220; }
 
         /* Stat item divider */
-        .stat-item + .stat-item {
-            padding-left: 2.5rem;
-            border-left: 1px solid rgba(255,255,255,0.1);
+        @media (min-width: 640px) {
+            .stat-item + .stat-item {
+                padding-left: 1.5rem;
+                border-left: 1px solid rgba(255,255,255,0.1);
+            }
+        }
+        @media (min-width: 768px) {
+            .stat-item + .stat-item { padding-left: 2.5rem; }
         }
     </style>
 </head>
@@ -240,13 +245,13 @@
 
 <!-- ===================== NAVIGATION ===================== -->
 <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-navy backdrop-blur-md border-b border-white/10 transition-all duration-300">
-    <div class="max-w-[1400px] mx-auto px-10 py-4 flex items-center justify-between">
-        <a href="#hero" class="text-gray-200 font-bold text-3xl tracking-tight">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 py-3 lg:py-4 flex items-center justify-between gap-2 lg:gap-6">
+        <a href="#hero" class="text-gray-200 font-bold text-sm min-[360px]:text-base min-[390px]:text-lg sm:text-2xl lg:text-xl min-[1200px]:text-3xl tracking-tight whitespace-nowrap">
             Mohammad Rashad Nadeer Kutty
         </a>
 
         <!-- Desktop -->
-        <div class="hidden md:flex items-center gap-8">
+        <div class="hidden lg:flex items-center gap-8 whitespace-nowrap">
             <a href="#about"          class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">About</a>
             <a href="#skills"         class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Skills</a>
             <a href="#experience"     class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Experience</a>
@@ -257,14 +262,14 @@
         </div>
 
         <!-- Mobile toggle -->
-        <button id="menu-btn" class="md:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Toggle menu">
+        <button id="menu-btn" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Toggle menu">
             <i class="fas fa-bars text-lg"></i>
         </button>
     </div>
 
     <!-- Mobile menu -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10">
-        <div class="px-6 py-5 flex flex-col gap-4 bg-navy">
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10">
+        <div class="px-6 sm:px-10 py-5 flex flex-col gap-4 bg-navy">
             <a href="#about"          class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">About</a>
             <a href="#skills"         class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Skills</a>
             <a href="#experience"     class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Experience</a>
@@ -291,9 +296,9 @@
     <!-- Secondary glow — lower right -->
     <div class="absolute bottom-0 right-0 w-[500px] h-[400px] bg-teal/6 rounded-full blur-[100px] pointer-events-none translate-x-1/4 translate-y-1/4"></div>
     <!-- Bottom fade -->
-    <div class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-surface to-transparent pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 right-0 h-20 min-[1200px]:h-40 bg-gradient-to-t from-surface to-transparent pointer-events-none"></div>
 
-    <div class="max-w-[1400px] mx-auto px-10 py-32 relative z-10 w-full">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 py-32 relative z-10 w-full">
         <div class="max-w-3xl">
             <!-- Status badge -->
             <div class="inline-flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-10">
@@ -301,7 +306,7 @@
                 <span class="text-gray-300 text-sm">Open to new opportunities &nbsp;·&nbsp; Dubai, UAE</span>
             </div>
 
-            <h1 class="text-5xl md:text-6xl lg:text-[4.25rem] font-extrabold text-gray-100 leading-[1.1] mb-6 tracking-tight">
+            <h1 class="text-4xl min-[390px]:text-5xl md:text-6xl lg:text-[4.25rem] font-extrabold text-gray-100 leading-[1.1] mb-6 tracking-tight">
                 Turning <span class="gradient-accent">Requirements</span><br class="hidden sm:block" />
                 Into Working Solutions
             </h1>
@@ -323,16 +328,16 @@
             </div>
 
             <!-- Stats row -->
-            <div class="flex flex-wrap gap-0 mt-16 pt-12 border-t border-white/10">
-                <div class="stat-item pr-10">
+            <div class="grid grid-cols-2 gap-x-6 gap-y-8 sm:flex sm:flex-wrap sm:gap-0 mt-16 pt-12 border-t border-white/10">
+                <div class="stat-item sm:pr-6 md:pr-10">
                     <div class="text-3xl font-bold text-gray-100">10<span class="text-accent">+</span></div>
                     <div class="text-gray-500 text-sm mt-1">Years Experience</div>
                 </div>
-                <div class="stat-item pr-10">
+                <div class="stat-item sm:pr-6 md:pr-10">
                     <div class="text-3xl font-bold text-gray-100">20<span class="text-accent">+</span></div>
                     <div class="text-gray-500 text-sm mt-1">Projects Delivered</div>
                 </div>
-                <div class="stat-item pr-10">
+                <div class="stat-item sm:pr-6 md:pr-10">
                     <div class="text-3xl font-bold text-gray-100">5<span class="text-accent">+</span></div>
                     <div class="text-gray-500 text-sm mt-1">Industries</div>
                 </div>
@@ -349,7 +354,7 @@
 
 <!-- ===================== ABOUT ===================== -->
 <section id="about" class="py-28 bg-warm">
-    <div class="max-w-[1400px] mx-auto px-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="grid md:grid-cols-2 gap-16 items-center">
 
             <!-- Photo col -->
@@ -443,7 +448,7 @@
 
 <!-- ===================== SKILLS ===================== -->
 <section id="skills" class="py-28 bg-surface">
-    <div class="max-w-[1400px] mx-auto px-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
             <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Expertise</div>
             <h2 class="text-4xl font-extrabold text-navy">Skills & Capabilities</h2>
@@ -568,7 +573,7 @@
 
 <!-- ===================== EXPERIENCE ===================== -->
 <section id="experience" class="py-28 bg-warm">
-    <div class="max-w-[1400px] mx-auto px-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
             <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Career</div>
             <h2 class="text-4xl font-extrabold text-navy">Professional Experience</h2>
@@ -814,14 +819,14 @@
 
 <!-- ===================== CERTIFICATIONS ===================== -->
 <section id="certifications" class="py-28 bg-surface">
-    <div class="max-w-[1400px] mx-auto px-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
             <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Credentials</div>
             <h2 class="text-4xl font-extrabold text-navy">Certifications</h2>
             <p class="text-gray-500 mt-4 max-w-xl mx-auto text-[15px]">Professional credentials and ongoing learning that validate expertise and a commitment to growth.</p>
         </div>
 
-        <div class="grid sm:grid-cols-3 gap-6 max-w-6xl mx-auto stagger">
+        <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto stagger">
 
             <!-- CBAP -->
             <div class="fade-in bg-white rounded-2xl p-7 border border-gray-100 shadow-sm card-glow group">
@@ -883,7 +888,7 @@
 
 <!-- ===================== TESTIMONIALS ===================== -->
 <section id="testimonials" class="py-28 bg-warm">
-    <div class="max-w-[1400px] mx-auto px-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
 
         <!-- Section header -->
         <div class="text-center mb-16 fade-in">
@@ -1065,7 +1070,7 @@
 
 <!-- ===================== BLOG — hidden until content is ready ===================== -->
 <section id="blog" class="py-28 bg-surface" style="display:none">
-    <div class="max-w-[1400px] mx-auto px-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
             <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Insights</div>
             <h2 class="text-4xl font-extrabold text-navy">Thoughts & Writing</h2>
@@ -1116,7 +1121,7 @@
 <!-- ===================== CONTACT ===================== -->
 <section id="contact" class="py-28 bg-navy relative overflow-hidden">
     <div class="absolute inset-0 dot-grid opacity-50"></div>
-    <div class="max-w-[1400px] mx-auto px-10 relative z-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 relative z-10">
         <div class="text-center mb-16 fade-in">
             <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</div>
             <h2 class="text-4xl font-extrabold text-white">Let's Talk</h2>
@@ -1252,7 +1257,7 @@
 
 <!-- ===================== FOOTER ===================== -->
 <footer class="bg-navy border-t border-white/10 py-8">
-    <div class="max-w-[1400px] mx-auto px-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div class="text-gray-500 text-sm">&copy; 2026 Rashad Nadeer. All rights reserved.</div>
         <div class="flex items-center gap-6 text-sm">
             <a href="https://www.linkedin.com/in/rashadnadeer/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-accent transition-colors">LinkedIn</a>
