@@ -13,7 +13,7 @@
             theme: {
                 extend: {
                     colors: {
-                        navy: '#0C1220', accent: '#4F62F5', teal: '#0D9488',
+                        navy: '#0C1220', mint: '#F2FBF7', accent: { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' }, teal: '#0D9488',
                         surface: '#EDF2F7', dark: '#111827', warm: '#FAFAF8'
                     },
                     fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] }
@@ -27,7 +27,7 @@
         ::-webkit-scrollbar { width: 6px; }
         ::-webkit-scrollbar-track { background: #EDF2F7; }
         ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 8px; }
-        ::selection { background: rgba(79,98,245,0.18); color: inherit; }
+        ::selection { background: rgba(36,220,157,0.18); color: inherit; }
         .topic-panel { display: none; }
         .topic-panel.active { display: block; }
         .side-link {
@@ -37,16 +37,16 @@
             cursor: pointer; transition: all 0.18s ease;
             border-left: 2px solid transparent; line-height: 1.4;
         }
-        .side-link:hover { color: #4F62F5; background: rgba(79,98,245,0.05); border-left-color: #4F62F5; }
-        .side-link.active { color: #4F62F5; background: rgba(79,98,245,0.07); border-left-color: #4F62F5; font-weight: 600; }
+        .side-link:hover { color: #0B7F59; background: rgba(36,220,157,0.05); border-left-color: #24DC9D; }
+        .side-link.active { color: #0B7F59; background: rgba(36,220,157,0.07); border-left-color: #24DC9D; font-weight: 600; }
         .topic-pill {
             padding: 0.4rem 1rem; border-radius: 9999px;
             font-size: 0.75rem; font-weight: 600;
             border: 1.5px solid #e2e8f0; color: #64748b; background: #fff;
             cursor: pointer; transition: all 0.18s; white-space: nowrap;
         }
-        .topic-pill:hover { border-color: #4F62F5; color: #4F62F5; }
-        .topic-pill.active { background: #4F62F5; border-color: #4F62F5; color: #fff; }
+        .topic-pill:hover { border-color: #24DC9D; color: #0B7F59; }
+        .topic-pill.active { background: #24DC9D; border-color: #24DC9D; color: #0C1220; }
         .notes h2 {
             font-size: 1.15rem; font-weight: 800; color: #0C1220;
             margin-top: 1.75rem; margin-bottom: 0.5rem;
@@ -59,7 +59,7 @@
         .notes li { font-size: 0.9rem; line-height: 1.8; color: #374151; margin-bottom: 0.3rem; }
         .notes strong { color: #0C1220; font-weight: 700; }
         .notes img { max-width: 100%; border-radius: 10px; margin: 14px 0; border: 1px solid #e2e8f0; }
-        .callout-blue { background: #f8faff; border-left: 3px solid #4F62F5; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
+        .callout-blue { background: #F2FBF7; border-left: 3px solid #24DC9D; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
         .callout-amber { background: #fffbeb; border-left: 3px solid #f59e0b; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
         .callout-teal  { background: #f0fdfa; border-left: 3px solid #0D9488; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
     </style>
@@ -74,37 +74,37 @@
     <link rel="canonical" href="https://www.rashadnadeer.com/pm-w7.html" />
 </head>
 <body class="bg-warm text-dark">
-<nav class="fixed top-0 left-0 right-0 z-50 bg-navy border-b border-white/10">
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 py-4 flex items-center justify-between">
-        <a href="index.html" class="text-gray-200 font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
-        <a href="learn.html" class="text-gray-400 hover:text-white text-sm font-medium transition-colors flex items-center gap-1.5">
+        <a href="index.html" class="text-navy font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
+        <a href="learn.html" class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors flex items-center gap-1.5">
             <i class="fas fa-arrow-left text-xs"></i> Learning Hub
         </a>
     </div>
 </nav>
 
 <!-- HEADER -->
-<div class="bg-navy pt-20 pb-8 border-b border-white/10">
+<div class="bg-mint pt-20 pb-8 border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10">
         <div class="flex items-center gap-2 text-xs text-gray-500 mb-6">
-            <a href="learn.html" class="hover:text-gray-300 transition-colors">Learning Hub</a>
+            <a href="learn.html" class="hover:text-navy transition-colors">Learning Hub</a>
             <i class="fas fa-chevron-right text-[9px]"></i>
-            <a href="learn.html" class="hover:text-gray-300 transition-colors">Product Management</a>
+            <a href="learn.html" class="hover:text-navy transition-colors">Product Management</a>
             <i class="fas fa-chevron-right text-[9px]"></i>
-            <span class="text-accent font-semibold">Week 7</span>
+            <span class="text-accent-deep font-semibold">Week 7</span>
         </div>
         <div class="flex flex-wrap items-start justify-between gap-5 mb-7">
             <div>
                 <div class="flex items-center gap-3 mb-2">
-                    <span class="bg-accent/20 text-accent text-xs font-bold px-3 py-1 rounded-full">Week 7 of 7</span>
-                    <span class="bg-white/10 text-gray-300 text-xs px-3 py-1 rounded-full">6 Topics</span>
-                    <span class="bg-white/10 text-gray-300 text-xs px-3 py-1 rounded-full">Self-paced</span>
+                    <span class="bg-accent/20 text-accent-deep text-xs font-bold px-3 py-1 rounded-full">Week 7 of 7</span>
+                    <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">6 Topics</span>
+                    <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">Self-paced</span>
                 </div>
-                <h1 class="text-3xl font-extrabold text-white tracking-tight mb-1">Product Roadmap</h1>
+                <h1 class="text-3xl font-extrabold text-navy tracking-tight mb-1">Product Roadmap</h1>
             </div>
             <div class="flex gap-2 flex-shrink-0">
-                <a href="pm-w6.html" class="px-4 py-2 bg-white/10 hover:bg-white/20 text-gray-300 text-sm rounded-lg transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Week 6</a>
-                <span class="px-4 py-2 bg-white/10 text-gray-500 text-sm rounded-lg cursor-not-allowed">Next →</span>
+                <a href="pm-w6.html" class="px-4 py-2 bg-gray-100 hover:bg-gray-100 text-gray-700 text-sm rounded-lg transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Week 6</a>
+                <span class="px-4 py-2 bg-gray-100 text-gray-500 text-sm rounded-lg cursor-not-allowed">Next →</span>
             </div>
         </div>
         <div class="flex flex-wrap gap-2">
@@ -164,8 +164,8 @@
             <!-- TOPIC: Customer Feedback -->
             <div id="panel-t0" class="topic-panel active">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(79,98,245,0.03)">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Topic 1 of 6</div>
+                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(36,220,157,0.03)">
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Topic 1 of 6</div>
                         <h2 class="text-xl font-extrabold text-navy">Customer Feedback</h2>
                     </div>
                     <div class="p-8 notes">
@@ -227,7 +227,7 @@
                     </div>
                 </div>
                 <div class="flex justify-end mt-5">
-                    <button onclick="showTopic('t1')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showTopic('t1')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         OKRs — Objectives and Key Results <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -236,8 +236,8 @@
             <!-- TOPIC: OKRs — Objectives and Key Results -->
             <div id="panel-t1" class="topic-panel ">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(79,98,245,0.03)">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Topic 2 of 6</div>
+                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(36,220,157,0.03)">
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Topic 2 of 6</div>
                         <h2 class="text-xl font-extrabold text-navy">OKRs — Objectives and Key Results</h2>
                     </div>
                     <div class="p-8 notes">
@@ -279,7 +279,7 @@
                     </div>
                 </div>
                 <div class="flex justify-end mt-5">
-                    <button onclick="showTopic('t2')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showTopic('t2')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         Prioritisation Frameworks <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -288,8 +288,8 @@
             <!-- TOPIC: Prioritisation Frameworks -->
             <div id="panel-t2" class="topic-panel ">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(79,98,245,0.03)">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Topic 3 of 6</div>
+                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(36,220,157,0.03)">
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Topic 3 of 6</div>
                         <h2 class="text-xl font-extrabold text-navy">Prioritisation Frameworks</h2>
                     </div>
                     <div class="p-8 notes">
@@ -342,7 +342,7 @@
                     </div>
                 </div>
                 <div class="flex justify-end mt-5">
-                    <button onclick="showTopic('t3')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showTopic('t3')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         Product Roadmap <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -351,8 +351,8 @@
             <!-- TOPIC: Product Roadmap -->
             <div id="panel-t3" class="topic-panel ">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(79,98,245,0.03)">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Topic 4 of 6</div>
+                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(36,220,157,0.03)">
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Topic 4 of 6</div>
                         <h2 class="text-xl font-extrabold text-navy">Product Roadmap</h2>
                     </div>
                     <div class="p-8 notes">
@@ -396,7 +396,7 @@
                     </div>
                 </div>
                 <div class="flex justify-end mt-5">
-                    <button onclick="showTopic('t4')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showTopic('t4')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         Stakeholder Management <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -405,8 +405,8 @@
             <!-- TOPIC: Stakeholder Management -->
             <div id="panel-t4" class="topic-panel ">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(79,98,245,0.03)">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Topic 5 of 6</div>
+                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(36,220,157,0.03)">
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Topic 5 of 6</div>
                         <h2 class="text-xl font-extrabold text-navy">Stakeholder Management</h2>
                     </div>
                     <div class="p-8 notes">
@@ -456,7 +456,7 @@
                     </div>
                 </div>
                 <div class="flex justify-end mt-5">
-                    <button onclick="showTopic('t5')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showTopic('t5')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         Writing PRDs <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -465,8 +465,8 @@
             <!-- TOPIC: Writing PRDs -->
             <div id="panel-t5" class="topic-panel ">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(79,98,245,0.03)">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Topic 6 of 6</div>
+                    <div class="px-8 py-5 border-b border-gray-100" style="background:rgba(36,220,157,0.03)">
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Topic 6 of 6</div>
                         <h2 class="text-xl font-extrabold text-navy">Writing PRDs</h2>
                     </div>
                     <div class="p-8 notes">
@@ -514,10 +514,10 @@
     </div>
 </div>
 
-<footer class="bg-navy mt-16 py-8 border-t border-white/10">
+<footer class="bg-white mt-16 py-8 border-t border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 flex flex-wrap items-center justify-between gap-4">
-        <div class="text-gray-400 text-sm">Mohammad Rashad Nadeer Kutty — PM Learning</div>
-        <a href="learn.html" class="text-gray-400 hover:text-white text-sm transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Back to Learning Hub</a>
+        <div class="text-gray-600 text-sm">Mohammad Rashad Nadeer Kutty — PM Learning</div>
+        <a href="learn.html" class="text-gray-600 hover:text-accent-deep text-sm transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Back to Learning Hub</a>
     </div>
 </footer>
 

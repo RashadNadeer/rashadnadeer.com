@@ -13,7 +13,7 @@
             theme: {
                 extend: {
                     colors: {
-                        navy: '#0C1220', accent: '#4F62F5', teal: '#0D9488',
+                        navy: '#0C1220', mint: '#F2FBF7', accent: { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' }, teal: '#0D9488',
                         surface: '#EDF2F7', dark: '#111827', warm: '#FAFAF8'
                     },
                     fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] }
@@ -27,7 +27,7 @@
         ::-webkit-scrollbar { width: 6px; }
         ::-webkit-scrollbar-track { background: #EDF2F7; }
         ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 8px; }
-        ::selection { background: rgba(79,98,245,0.18); color: inherit; }
+        ::selection { background: rgba(36,220,157,0.18); color: inherit; }
 
         /* Panel switching */
         .day-panel { display: none; }
@@ -41,8 +41,8 @@
             cursor: pointer; transition: all 0.18s ease;
             border-left: 2px solid transparent;
         }
-        .side-link:hover { color: #4F62F5; background: rgba(79,98,245,0.05); border-left-color: #4F62F5; }
-        .side-link.active { color: #4F62F5; background: rgba(79,98,245,0.07); border-left-color: #4F62F5; font-weight: 600; }
+        .side-link:hover { color: #0B7F59; background: rgba(36,220,157,0.05); border-left-color: #24DC9D; }
+        .side-link.active { color: #0B7F59; background: rgba(36,220,157,0.07); border-left-color: #24DC9D; font-weight: 600; }
         .side-link.assignment-link { color: #0D9488; }
         .side-link.assignment-link:hover { background: rgba(13,148,136,0.06); border-left-color: #0D9488; }
         .side-link.assignment-link.active { color: #0D9488; background: rgba(13,148,136,0.08); border-left-color: #0D9488; }
@@ -54,8 +54,8 @@
             border: 1.5px solid #e2e8f0; color: #64748b; background: #fff;
             cursor: pointer; transition: all 0.18s;
         }
-        .day-pill:hover { border-color: #4F62F5; color: #4F62F5; }
-        .day-pill.active { background: #4F62F5; border-color: #4F62F5; color: #fff; }
+        .day-pill:hover { border-color: #24DC9D; color: #0B7F59; }
+        .day-pill.active { background: #24DC9D; border-color: #24DC9D; color: #0C1220; }
         .day-pill.assign-pill { border-color: #99f6e4; color: #0D9488; }
         .day-pill.assign-pill.active { background: #0D9488; border-color: #0D9488; color: #fff; }
 
@@ -73,10 +73,10 @@
         .notes strong { color: #0C1220; font-weight: 700; }
 
         /* Callout blocks */
-        .callout-blue { background: #f8faff; border-left: 3px solid #4F62F5; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
+        .callout-blue { background: #F2FBF7; border-left: 3px solid #24DC9D; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
         .callout-amber { background: #fffbeb; border-left: 3px solid #f59e0b; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
         .callout-teal  { background: #f0fdfa; border-left: 3px solid #0D9488; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
-        .callout-navy  { background: #0C1220; padding: 1.25rem 1.5rem; border-radius: 10px; margin: 1rem 0; }
+        .callout-navy  { background: #F2FBF7; border: 1px solid rgba(36,220,157,0.3); padding: 1.25rem 1.5rem; border-radius: 10px; margin: 1rem 0; }
     </style>
 
     <!-- Google Analytics -->
@@ -95,11 +95,11 @@
 <body class="bg-warm text-dark">
 
 <!-- NAV -->
-<nav class="fixed top-0 left-0 right-0 z-50 bg-navy border-b border-white/10">
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 py-4 flex items-center justify-between">
-        <a href="index.html" class="text-gray-200 font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
+        <a href="index.html" class="text-navy font-bold text-xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
         <div class="flex items-center gap-6">
-            <a href="learn.html" class="text-gray-400 hover:text-white text-sm font-medium transition-colors flex items-center gap-1.5">
+            <a href="learn.html" class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors flex items-center gap-1.5">
                 <i class="fas fa-arrow-left text-xs"></i> Learning Hub
             </a>
         </div>
@@ -107,30 +107,30 @@
 </nav>
 
 <!-- BREADCRUMB + HEADER -->
-<div class="bg-navy pt-20 pb-8 border-b border-white/10">
+<div class="bg-mint pt-20 pb-8 border-b border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10">
         <!-- Breadcrumb -->
         <div class="flex items-center gap-2 text-xs text-gray-500 mb-6">
-            <a href="learn.html" class="hover:text-gray-300 transition-colors">Learning Hub</a>
+            <a href="learn.html" class="hover:text-navy transition-colors">Learning Hub</a>
             <i class="fas fa-chevron-right text-[9px]"></i>
-            <a href="learn.html" class="hover:text-gray-300 transition-colors">Product Management</a>
+            <a href="learn.html" class="hover:text-navy transition-colors">Product Management</a>
             <i class="fas fa-chevron-right text-[9px]"></i>
-            <span class="text-accent font-semibold">Week 1</span>
+            <span class="text-accent-deep font-semibold">Week 1</span>
         </div>
 
         <!-- Title row -->
         <div class="flex flex-wrap items-start justify-between gap-5 mb-7">
             <div>
                 <div class="flex items-center gap-3 mb-2">
-                    <span class="bg-accent/20 text-accent text-xs font-bold px-3 py-1 rounded-full">Week 1 of 7</span>
-                    <span class="bg-white/10 text-gray-300 text-xs px-3 py-1 rounded-full">Self Study Complete</span>
+                    <span class="bg-accent/20 text-accent-deep text-xs font-bold px-3 py-1 rounded-full">Week 1 of 7</span>
+                    <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">Self Study Complete</span>
                 </div>
-                <h1 class="text-3xl font-extrabold text-white tracking-tight mb-1">Problem Solving Mindset</h1>
-                <p class="text-gray-400 text-sm">3 resources · 1 interview prep session · 1 assignment exercise</p>
+                <h1 class="text-3xl font-extrabold text-navy tracking-tight mb-1">Problem Solving Mindset</h1>
+                <p class="text-gray-600 text-sm">3 resources · 1 interview prep session · 1 assignment exercise</p>
             </div>
             <div class="flex gap-2 flex-shrink-0">
-                <span class="px-4 py-2 bg-white/10 text-gray-500 text-sm rounded-lg cursor-not-allowed">← Week 0</span>
-                <a href="pm-w2.html" class="px-4 py-2 bg-accent hover:bg-indigo-500 text-white text-sm rounded-lg transition-colors flex items-center gap-2">Week 2 <i class="fas fa-arrow-right text-xs"></i></a>
+                <span class="px-4 py-2 bg-gray-100 text-gray-500 text-sm rounded-lg cursor-not-allowed">← Week 0</span>
+                <a href="pm-w2.html" class="px-4 py-2 bg-accent hover:bg-accent-hover text-navy text-sm rounded-lg transition-colors flex items-center gap-2">Week 2 <i class="fas fa-arrow-right text-xs"></i></a>
             </div>
         </div>
 
@@ -205,7 +205,7 @@
             <div id="panel-d1" class="day-panel active">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                     <div class="px-8 py-5 border-b border-gray-100 bg-accent/4">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Day 1 · Resource 1</div>
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Day 1 · Resource 1</div>
                         <h2 class="text-xl font-extrabold text-navy">MECE Framework and Issue Trees</h2>
                     </div>
                     <div class="p-8 notes">
@@ -219,8 +219,8 @@
                         <p>If two branches overlap, you are double-counting the same cause. If something is missing, you might build the wrong solution entirely.</p>
 
                         <div class="callout-blue">
-                            <p class="text-sm text-indigo-900 font-semibold m-0">Why PMs use MECE</p>
-                            <p class="text-sm text-indigo-800 mt-1 m-0">When a product metric drops, there are many possible explanations. Without MECE thinking, you chase symptoms or overlook entire categories of causes. MECE ensures you look at the full picture before deciding where to focus.</p>
+                            <p class="text-sm text-emerald-900 font-semibold m-0">Why PMs use MECE</p>
+                            <p class="text-sm text-emerald-800 mt-1 m-0">When a product metric drops, there are many possible explanations. Without MECE thinking, you chase symptoms or overlook entire categories of causes. MECE ensures you look at the full picture before deciding where to focus.</p>
                         </div>
 
                         <h2>What is an Issue Tree?</h2>
@@ -237,41 +237,41 @@
 
                         <h3>Issue Tree — Applied to Urban Company Plus</h3>
                         <div class="callout-navy">
-                            <div class="text-white font-bold text-sm mb-4">Problem: Decline in Plus member retention rate</div>
+                            <div class="text-navy font-bold text-sm mb-4">Problem: Decline in Plus member retention rate</div>
                             <div class="space-y-4 text-sm">
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">A — Acquisition Quality</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">A — Acquisition Quality</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>A1 — Wrong customer segment acquired through promotions</div>
                                         <div>A2 — Misleading offers attracting deal-seekers who never intended to stay</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">B — Product Value Gap</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">B — Product Value Gap</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>B1 — Service quality below what was expected at sign-up</div>
                                         <div>B2 — Plus benefits not clearly visible or communicated in the app</div>
                                         <div>B3 — Low usage of features that are exclusive to Plus members</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">C — Pricing and Perceived Value</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">C — Pricing and Perceived Value</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>C1 — Subscription feels too expensive relative to how often the user books</div>
                                         <div>C2 — Renewal experience is friction-heavy or lacks a timely reminder</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">D — Service and Support Experience</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">D — Service and Support Experience</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>D1 — Service professional no-shows or late arrivals</div>
                                         <div>D2 — Complaints not resolved quickly enough for Plus members</div>
                                         <div>D3 — No differentiated support experience for Plus vs standard users</div>
                                     </div>
                                 </div>
                                 <div>
-                                    <div class="text-accent font-semibold mb-1">E — External Factors</div>
-                                    <div class="pl-4 text-gray-400 space-y-1 text-xs">
+                                    <div class="text-accent-deep font-semibold mb-1">E — External Factors</div>
+                                    <div class="pl-4 text-gray-600 space-y-1 text-xs">
                                         <div>E1 — Competitors offering better pricing or perks</div>
                                         <div>E2 — Seasonal drop in service demand</div>
                                     </div>
@@ -294,7 +294,7 @@
                     </div>
                 </div>
                 <div class="flex justify-end mt-5">
-                    <button onclick="showDay('d2')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showDay('d2')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         Day 2 — Business Outcomes <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -306,7 +306,7 @@
             <div id="panel-d2" class="day-panel">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                     <div class="px-8 py-5 border-b border-gray-100 bg-accent/4">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Day 2 · Resource 2</div>
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Day 2 · Resource 2</div>
                         <h2 class="text-xl font-extrabold text-navy">Business Outcomes and Product Outcomes</h2>
                     </div>
                     <div class="p-8 notes">
@@ -350,28 +350,28 @@
                         <div class="callout-navy">
                             <div class="space-y-3">
                                 <div class="text-center">
-                                    <div class="inline-block bg-accent text-white text-sm font-bold px-5 py-2 rounded-lg">Business Outcome: Plus Member Retention Rate</div>
+                                    <div class="inline-block bg-accent text-navy text-sm font-bold px-5 py-2 rounded-lg">Business Outcome: Plus Member Retention Rate</div>
                                 </div>
-                                <div class="text-center text-gray-500 text-xs">↓ directly influenced by</div>
+                                <div class="text-center text-gray-600 text-xs">↓ directly influenced by</div>
                                 <div class="grid grid-cols-2 gap-3">
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome A</div>
-                                        <div class="text-white text-sm">Engagement rate with Plus-exclusive features</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome A</div>
+                                        <div class="text-navy text-sm">Engagement rate with Plus-exclusive features</div>
                                     </div>
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome B</div>
-                                        <div class="text-white text-sm">Successful service bookings per month</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome B</div>
+                                        <div class="text-navy text-sm">Successful service bookings per month</div>
                                     </div>
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome C</div>
-                                        <div class="text-white text-sm">Onboarding completion rate for new Plus members</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome C</div>
+                                        <div class="text-navy text-sm">Onboarding completion rate for new Plus members</div>
                                     </div>
-                                    <div class="bg-white/10 rounded-lg p-3">
-                                        <div class="text-xs font-bold text-gray-400 mb-1">Product Outcome D</div>
-                                        <div class="text-white text-sm">Post-service satisfaction score (NPS)</div>
+                                    <div class="bg-gray-100 rounded-lg p-3">
+                                        <div class="text-xs font-bold text-gray-600 mb-1">Product Outcome D</div>
+                                        <div class="text-navy text-sm">Post-service satisfaction score (NPS)</div>
                                     </div>
                                 </div>
-                                <div class="text-center text-gray-500 text-xs mt-2">↓ each outcome driven by input metrics (session frequency, feature clicks, booking success rate...)</div>
+                                <div class="text-center text-gray-600 text-xs mt-2">↓ each outcome driven by input metrics (session frequency, feature clicks, booking success rate...)</div>
                             </div>
                         </div>
 
@@ -393,10 +393,10 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-5">
-                    <button onclick="showDay('d1')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showDay('d1')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
                         <i class="fas fa-arrow-left text-xs"></i> Day 1
                     </button>
-                    <button onclick="showDay('d3')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showDay('d3')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         Day 3 — Problem Space <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -408,7 +408,7 @@
             <div id="panel-d3" class="day-panel">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                     <div class="px-8 py-5 border-b border-gray-100 bg-accent/4">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">Day 3 · Resource 3</div>
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-accent-deep mb-1">Day 3 · Resource 3</div>
                         <h2 class="text-xl font-extrabold text-navy">Problem Space vs Solution Space</h2>
                     </div>
                     <div class="p-8 notes">
@@ -456,16 +456,16 @@
                         <div class="callout-navy">
                             <div class="text-sm space-y-3">
                                 <div class="flex gap-3">
-                                    <div class="text-accent font-bold w-28 flex-shrink-0">Issue Tree</div>
-                                    <div class="text-gray-300">Fully in Problem Space — maps every possible reason why retention is dropping</div>
+                                    <div class="text-accent-deep font-bold w-28 flex-shrink-0">Issue Tree</div>
+                                    <div class="text-gray-700">Fully in Problem Space — maps every possible reason why retention is dropping</div>
                                 </div>
                                 <div class="flex gap-3">
-                                    <div class="text-accent font-bold w-28 flex-shrink-0">KPI Tree</div>
-                                    <div class="text-gray-300">Also Problem Space — maps which product outcomes drive the business outcome, so you know where to look</div>
+                                    <div class="text-accent-deep font-bold w-28 flex-shrink-0">KPI Tree</div>
+                                    <div class="text-gray-700">Also Problem Space — maps which product outcomes drive the business outcome, so you know where to look</div>
                                 </div>
                                 <div class="flex gap-3">
-                                    <div class="text-gray-500 font-bold w-28 flex-shrink-0">Not asked yet</div>
-                                    <div class="text-gray-500">Feature ideas, solutions, what to build — that comes in later weeks</div>
+                                    <div class="text-gray-600 font-bold w-28 flex-shrink-0">Not asked yet</div>
+                                    <div class="text-gray-600">Feature ideas, solutions, what to build — that comes in later weeks</div>
                                 </div>
                             </div>
                         </div>
@@ -487,10 +487,10 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-5">
-                    <button onclick="showDay('d2')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showDay('d2')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
                         <i class="fas fa-arrow-left text-xs"></i> Day 2
                     </button>
-                    <button onclick="showDay('d4')" class="flex items-center gap-2 bg-accent hover:bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showDay('d4')" class="flex items-center gap-2 bg-accent hover:bg-accent-hover text-navy px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
                         Day 4 — Interview Prep <i class="fas fa-arrow-right text-xs"></i>
                     </button>
                 </div>
@@ -501,48 +501,48 @@
             ═══════════════════════════════ -->
             <div id="panel-d4" class="day-panel">
                 <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-                    <div class="px-8 py-5 border-b border-gray-100 bg-indigo-50">
-                        <div class="text-[11px] font-bold uppercase tracking-widest text-indigo-400 mb-1">Day 4 · Interview Prep · Session 1 · 4 August · Speaker: Ishant</div>
+                    <div class="px-8 py-5 border-b border-gray-100 bg-emerald-50">
+                        <div class="text-[11px] font-bold uppercase tracking-widest text-emerald-700 mb-1">Day 4 · Interview Prep · Session 1 · 4 August · Speaker: Ishant</div>
                         <h2 class="text-xl font-extrabold text-navy">Asking Clarifying Questions</h2>
                     </div>
                     <div class="p-8 notes">
 
                         <div class="callout-blue">
-                            <p class="text-sm text-indigo-800 m-0">Interview preparation runs as a parallel weekly session alongside each week's self-study. This session is 1 hour and runs in Week 1.</p>
+                            <p class="text-sm text-emerald-800 m-0">Interview preparation runs as a parallel weekly session alongside each week's self-study. This session is 1 hour and runs in Week 1.</p>
                         </div>
 
                         <h2>Session Topics — From the Notes</h2>
                         <div class="space-y-4 mt-4">
                             <div class="flex items-start gap-4 p-4 bg-surface rounded-xl">
-                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">1</div>
+                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">1</div>
                                 <div>
                                     <div class="font-bold text-navy text-sm">What do the interviewer wants to know?</div>
                                     <p class="text-gray-500 text-xs mt-1 m-0">Every PM interview question is testing something specific — structured thinking, user empathy, prioritisation, communication clarity. Understanding what is being tested helps you answer what is actually being asked, not just the surface question.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-4 p-4 bg-surface rounded-xl">
-                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">2</div>
+                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">2</div>
                                 <div>
                                     <div class="font-bold text-navy text-sm">APM and PM interview differences and structure</div>
                                     <p class="text-gray-500 text-xs mt-1 m-0">APM (Associate PM) interviews tend to focus more on thinking process and potential. Senior PM interviews test depth of experience and outcome ownership. Understanding the difference shapes how you frame your answers and what you emphasise.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-4 p-4 bg-surface rounded-xl">
-                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">3</div>
+                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">3</div>
                                 <div>
                                     <div class="font-bold text-navy text-sm">The right way to start answering the questions</div>
                                     <p class="text-gray-500 text-xs mt-1 m-0">Never jump straight into an answer. Pause briefly, clarify the question, state your approach, and then answer. This signals structured thinking — which is exactly what interviewers look for in a PM candidate.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-4 p-4 bg-surface rounded-xl">
-                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">4</div>
+                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">4</div>
                                 <div>
                                     <div class="font-bold text-navy text-sm">Always ask "Why"</div>
                                     <p class="text-gray-500 text-xs mt-1 m-0">When given a prompt — "design a product for elderly users" or "a metric has dropped by 20%" — ask why before answering. Why is this problem being prioritised? Why is this metric the focus? Understanding the intent behind the question helps you give a more relevant answer.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-4 p-4 bg-surface rounded-xl">
-                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">5</div>
+                                <div class="w-7 h-7 bg-accent rounded-full flex items-center justify-center flex-shrink-0 text-navy text-xs font-bold">5</div>
                                 <div>
                                     <div class="font-bold text-navy text-sm">What are good questions to ask?</div>
                                     <p class="text-gray-500 text-xs mt-1 m-0">Good clarifying questions narrow scope, confirm assumptions, and show user-centric thinking. Examples: "Who is the primary user?" / "Are we optimising for growth or engagement?" / "Is there a specific geography or platform in focus?" Avoid questions with obvious answers.</p>
@@ -555,11 +555,11 @@
 
                         <h3>Example — How to open a PM interview answer</h3>
                         <div class="callout-navy">
-                            <div class="text-gray-400 text-xs mb-2">Interviewer: "How would you improve Urban Company?"</div>
-                            <div class="text-white text-sm space-y-2">
-                                <div><span class="text-accent font-semibold">Clarify goal:</span> "Before I answer, can I clarify — are we looking to improve retention, acquisition, or revenue? And is the focus on the Plus subscription or the broader platform?"</div>
-                                <div><span class="text-accent font-semibold">Confirm user:</span> "Should I focus on existing Plus members, new users, or service professionals?"</div>
-                                <div><span class="text-accent font-semibold">State approach:</span> "Given that context, I would structure this by first understanding why users are dropping off, then identifying the highest-impact product outcome to improve..."</div>
+                            <div class="text-gray-600 text-xs mb-2">Interviewer: "How would you improve Urban Company?"</div>
+                            <div class="text-navy text-sm space-y-2">
+                                <div><span class="text-accent-deep font-semibold">Clarify goal:</span> "Before I answer, can I clarify — are we looking to improve retention, acquisition, or revenue? And is the focus on the Plus subscription or the broader platform?"</div>
+                                <div><span class="text-accent-deep font-semibold">Confirm user:</span> "Should I focus on existing Plus members, new users, or service professionals?"</div>
+                                <div><span class="text-accent-deep font-semibold">State approach:</span> "Given that context, I would structure this by first understanding why users are dropping off, then identifying the highest-impact product outcome to improve..."</div>
                             </div>
                         </div>
 
@@ -571,7 +571,7 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-5">
-                    <button onclick="showDay('d3')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showDay('d3')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
                         <i class="fas fa-arrow-left text-xs"></i> Day 3
                     </button>
                     <button onclick="showDay('assign')" class="flex items-center gap-2 bg-teal hover:bg-teal/80 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
@@ -606,14 +606,14 @@
                         <h2>Your Tasks</h2>
                         <div class="space-y-4 mt-4">
                             <div class="flex items-start gap-4 p-5 border border-gray-100 rounded-xl bg-surface">
-                                <div class="w-8 h-8 bg-accent/10 rounded-xl flex items-center justify-center flex-shrink-0 font-bold text-accent text-sm">1</div>
+                                <div class="w-8 h-8 bg-accent/10 rounded-xl flex items-center justify-center flex-shrink-0 font-bold text-accent-deep text-sm">1</div>
                                 <div>
                                     <div class="font-bold text-navy text-sm mb-1">Create an Issue Tree for the problem.</div>
                                     <p class="text-gray-500 text-xs m-0">Use the MECE Framework to break down all possible reasons for the Plus member retention decline into mutually exclusive, collectively exhaustive branches.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-4 p-5 border border-gray-100 rounded-xl bg-surface">
-                                <div class="w-8 h-8 bg-accent/10 rounded-xl flex items-center justify-center flex-shrink-0 font-bold text-accent text-sm">2</div>
+                                <div class="w-8 h-8 bg-accent/10 rounded-xl flex items-center justify-center flex-shrink-0 font-bold text-accent-deep text-sm">2</div>
                                 <div>
                                     <div class="font-bold text-navy text-sm mb-1">Create a KPI Tree for the business outcome here and answer this question — what product outcomes can directly affect the business outcome?</div>
                                     <p class="text-gray-500 text-xs m-0">Map the business outcome (retention rate) to the product outcomes that directly influence it. State clearly which product outcomes matter most and why.</p>
@@ -642,7 +642,7 @@
                     </div>
                 </div>
                 <div class="flex justify-between mt-5">
-                    <button onclick="showDay('d4')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <button onclick="showDay('d4')" class="flex items-center gap-2 border border-gray-200 hover:border-accent hover:text-accent-deep text-gray-500 px-5 py-3 rounded-xl font-semibold text-sm transition-colors">
                         <i class="fas fa-arrow-left text-xs"></i> Day 4
                     </button>
                     <a href="pm-w2.html" class="flex items-center gap-2 bg-navy hover:bg-dark text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
@@ -656,12 +656,12 @@
 </div>
 
 <!-- FOOTER -->
-<footer class="bg-navy mt-16 py-6 border-t border-white/10">
+<footer class="bg-white mt-16 py-6 border-t border-gray-200">
     <div class="max-w-[1400px] mx-auto px-10 flex flex-wrap items-center justify-between gap-4 text-sm">
         <div class="text-gray-500">Week 1 — Problem Solving Mindset</div>
         <div class="flex items-center gap-5">
-            <a href="learn.html" class="text-gray-400 hover:text-white transition-colors">Learning Hub</a>
-            <a href="pm-w2.html" class="text-accent hover:text-white transition-colors flex items-center gap-1.5">Week 2 <i class="fas fa-arrow-right text-xs"></i></a>
+            <a href="learn.html" class="text-gray-600 hover:text-accent-deep transition-colors">Learning Hub</a>
+            <a href="pm-w2.html" class="text-accent-deep hover:text-accent-deep transition-colors flex items-center gap-1.5">Week 2 <i class="fas fa-arrow-right text-xs"></i></a>
         </div>
     </div>
 </footer>

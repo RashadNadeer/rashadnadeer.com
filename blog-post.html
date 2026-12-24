@@ -17,8 +17,8 @@
             theme: {
                 extend: {
                     colors: {
-                        navy:   '#0C1220',
-                        accent: '#4F62F5',
+                        navy:   '#0C1220', mint: '#F2FBF7',
+                        accent: { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' },
                         teal:   '#0D9488',
                         surface:'#EDF2F7',
                         dark:   '#111827',
@@ -42,7 +42,7 @@
         ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 8px; }
         ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
 
-        ::selection { background: rgba(79, 98, 245, 0.18); color: inherit; }
+        ::selection { background: rgba(36, 220, 157, 0.18); color: inherit; }
 
         /* TOC sidebar */
         .toc-sidebar {
@@ -67,8 +67,8 @@
             text-decoration: none;
             line-height: 1.4;
         }
-        .toc-h2:hover { color: #4F62F5; border-left-color: #4F62F5; background: rgba(79,98,245,0.04); }
-        .toc-h2.active { color: #4F62F5; border-left-color: #4F62F5; background: rgba(79,98,245,0.06); }
+        .toc-h2:hover { color: #0B7F59; border-left-color: #24DC9D; background: rgba(36,220,157,0.04); }
+        .toc-h2.active { color: #0B7F59; border-left-color: #24DC9D; background: rgba(36,220,157,0.06); }
 
         .toc-h3 {
             display: block;
@@ -81,8 +81,8 @@
             text-decoration: none;
             line-height: 1.4;
         }
-        .toc-h3:hover { color: #4F62F5; border-left-color: #c7d2fe; }
-        .toc-h3.active { color: #4F62F5; border-left-color: #c7d2fe; }
+        .toc-h3:hover { color: #0B7F59; border-left-color: #A7F0D3; }
+        .toc-h3.active { color: #0B7F59; border-left-color: #A7F0D3; }
 
         /* Article typography */
         .article-content h2 {
@@ -122,10 +122,10 @@
             margin-bottom: 0.4rem;
         }
         .article-content strong { color: #0C1220; font-weight: 700; }
-        .article-content a { color: #4F62F5; text-decoration: underline; text-underline-offset: 3px; }
+        .article-content a { color: #0B7F59; text-decoration: underline; text-underline-offset: 3px; }
         .article-content blockquote {
-            border-left: 4px solid #4F62F5;
-            background: rgba(79,98,245,0.04);
+            border-left: 4px solid #24DC9D;
+            background: rgba(36,220,157,0.04);
             padding: 1rem 1.5rem;
             border-radius: 0 8px 8px 0;
             margin: 1.5rem 0;
@@ -134,7 +134,7 @@
         }
         .article-content code {
             background: #EDF2F7;
-            color: #4F62F5;
+            color: #0B7F59;
             padding: 0.15rem 0.4rem;
             border-radius: 4px;
             font-size: 0.875rem;
@@ -166,14 +166,14 @@
 <body class="bg-warm text-dark">
 
     <!-- Top bar -->
-    <header class="bg-navy border-b border-white/10 py-3 px-10 flex items-center justify-between sticky top-0 z-50">
-        <a href="index.html" class="flex items-center gap-2 text-gray-400 hover:text-gray-200 text-sm font-medium transition-colors">
+    <header class="bg-white border-b border-gray-200 py-3 px-10 flex items-center justify-between sticky top-0 z-50">
+        <a href="index.html" class="flex items-center gap-2 text-gray-600 hover:text-navy text-sm font-medium transition-colors">
             <i class="fas fa-arrow-left text-xs"></i> Back to Portfolio
         </a>
-        <a href="index.html" class="text-gray-200 font-bold text-base tracking-tight">
+        <a href="index.html" class="text-navy font-bold text-base tracking-tight">
             Mohammad Rashad Nadeer Kutty
         </a>
-        <a href="index.html" class="text-gray-400 hover:text-accent text-sm font-medium transition-colors flex items-center gap-1.5">
+        <a href="index.html" class="text-gray-600 hover:text-accent-deep text-sm font-medium transition-colors flex items-center gap-1.5">
             <i class="fas fa-home text-xs"></i> Home
         </a>
     </header>
@@ -186,7 +186,7 @@
             <div class="toc-sidebar">
                 <!-- Category + read time -->
                 <div class="mb-6">
-                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent text-[11px] font-semibold px-3 py-1 rounded-full">
+                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent-deep text-[11px] font-semibold px-3 py-1 rounded-full">
                         <i class="fas fa-tag text-[9px]"></i> Business Analysis
                     </span>
                     <div class="flex items-center gap-1.5 text-gray-400 text-xs mt-3">
@@ -216,7 +216,7 @@
                 <div class="mt-8 pt-6 border-t border-gray-200">
                     <div class="text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-3 px-1">Share</div>
                     <div class="flex gap-2 px-1">
-                        <a href="#" onclick="shareLinkedIn()" class="w-8 h-8 bg-surface hover:bg-accent hover:text-white text-gray-500 rounded-lg flex items-center justify-center transition-all duration-200 text-xs">
+                        <a href="#" onclick="shareLinkedIn()" class="w-8 h-8 bg-surface hover:bg-accent hover:text-navy text-gray-500 rounded-lg flex items-center justify-center transition-all duration-200 text-xs">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
                         <a href="#" onclick="shareTwitter()" class="w-8 h-8 bg-surface hover:bg-navy hover:text-white text-gray-500 rounded-lg flex items-center justify-center transition-all duration-200 text-xs">
@@ -236,7 +236,7 @@
             <!-- Article header -->
             <div class="mb-10">
                 <div class="flex flex-wrap items-center gap-3 mb-5 text-sm text-gray-400">
-                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent text-[11px] font-semibold px-3 py-1 rounded-full">
+                    <span class="inline-flex items-center gap-1.5 bg-accent/10 text-accent-deep text-[11px] font-semibold px-3 py-1 rounded-full">
                         <i class="fas fa-tag text-[9px]"></i> Business Analysis
                     </span>
                     <span class="flex items-center gap-1"><i class="fas fa-calendar-alt text-[11px]"></i> April 2026</span>
@@ -312,13 +312,13 @@
                         <div class="font-bold text-navy">Mohammad Rashad Nadeer Kutty</div>
                         <div class="text-gray-500 text-sm mt-0.5">Implementation & Support Lead with 10+ years across healthcare systems, enterprise platforms, and complex business environments. Based in Dubai, UAE.</div>
                         <a href="https://www.linkedin.com/in/rashadnadeer/" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-1.5 text-accent text-sm font-semibold mt-2 hover:underline">
+                           class="inline-flex items-center gap-1.5 text-accent-deep text-sm font-semibold mt-2 hover:underline">
                             <i class="fab fa-linkedin text-xs"></i> Connect on LinkedIn
                         </a>
                     </div>
                 </div>
 
-                <a href="index.html#blog" class="inline-flex items-center gap-2 text-gray-500 hover:text-accent text-sm font-medium mt-6 transition-colors">
+                <a href="index.html#blog" class="inline-flex items-center gap-2 text-gray-500 hover:text-accent-deep text-sm font-medium mt-6 transition-colors">
                     <i class="fas fa-arrow-left text-xs"></i> All Articles
                 </a>
             </div>

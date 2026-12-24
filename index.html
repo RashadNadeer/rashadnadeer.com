@@ -92,8 +92,8 @@
             theme: {
                 extend: {
                     colors: {
-                        navy:    '#0C1220',
-                        accent:  '#4F62F5',
+                        navy:    '#0C1220', mint: '#F2FBF7',
+                        accent:  { DEFAULT: '#24DC9D', hover: '#12A877', deep: '#0B7F59' },
                         teal:    '#0D9488',
                         surface: '#EDF2F7',
                         dark:    '#111827',
@@ -118,7 +118,7 @@
         ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
 
         /* Text selection */
-        ::selection { background: rgba(79, 98, 245, 0.18); color: inherit; }
+        ::selection { background: rgba(36, 220, 157, 0.18); color: inherit; }
 
         /* Fade-in on scroll */
         .fade-in {
@@ -153,7 +153,7 @@
             left: 0;
             width: 0;
             height: 2px;
-            background: linear-gradient(90deg, #4F62F5, #818CF8);
+            background: linear-gradient(90deg, #24DC9D, #7BF0C6);
             border-radius: 2px;
             transition: width 0.25s ease;
         }
@@ -166,7 +166,7 @@
             padding-left: 1.5rem;
             border-left: 2px solid #e5e7eb;
         }
-        .tl-item.accent-line { border-left-color: #4F62F5; }
+        .tl-item.accent-line { border-left-color: #24DC9D; }
         .tl-dot {
             position: absolute;
             left: -0.45rem;
@@ -177,16 +177,16 @@
             border: 2px solid #fff;
             box-shadow: 0 0 0 2px #e5e7eb;
         }
-        .tl-item.accent-line .tl-dot { box-shadow: 0 0 0 2px #4F62F5; background: #4F62F5; }
+        .tl-item.accent-line .tl-dot { box-shadow: 0 0 0 2px #24DC9D; background: #24DC9D; }
 
         /* Hero background */
         .hero-bg {
-            background: linear-gradient(145deg, #080D1B 0%, #0C1220 55%, #0A1128 100%);
+            background: linear-gradient(180deg, #F2FBF7 0%, #FFFFFF 100%);
         }
 
         /* Hero dot grid — slightly warmer and more subtle */
         .dot-grid {
-            background-image: radial-gradient(circle, rgba(255,255,255,0.07) 1px, transparent 1px);
+            background-image: radial-gradient(circle, rgba(18,168,119,0.12) 1px, transparent 1px);
             background-size: 28px 28px;
         }
 
@@ -209,7 +209,7 @@
 
         /* Gradient accent text */
         .gradient-accent {
-            background: linear-gradient(120deg, #4F62F5 0%, #818CF8 100%);
+            background: linear-gradient(120deg, #24DC9D 0%, #12A877 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -221,23 +221,23 @@
         }
         .card-glow:hover {
             transform: translateY(-4px);
-            box-shadow: 0 16px 40px -8px rgba(79, 98, 245, 0.14), 0 6px 16px -4px rgba(0,0,0,0.08);
-            border-color: rgba(79, 98, 245, 0.18) !important;
+            box-shadow: 0 16px 40px -8px rgba(36, 220, 157, 0.14), 0 6px 16px -4px rgba(0,0,0,0.08);
+            border-color: rgba(36, 220, 157, 0.18) !important;
         }
 
         /* Hero top accent stripe */
         .hero-stripe {
-            background: linear-gradient(90deg, transparent 0%, #4F62F5 30%, #818CF8 60%, transparent 100%);
+            background: linear-gradient(90deg, transparent 0%, #24DC9D 30%, #7BF0C6 60%, transparent 100%);
         }
 
         /* Select styling */
-        select option { background: #0C1220; }
+        select option { background: #fff; }
 
         /* Stat item divider */
         @media (min-width: 640px) {
             .stat-item + .stat-item {
                 padding-left: 1.5rem;
-                border-left: 1px solid rgba(255,255,255,0.1);
+                border-left: 1px solid #e5e7eb;
             }
         }
         @media (min-width: 768px) {
@@ -248,39 +248,39 @@
 <body class="bg-surface text-dark antialiased">
 
 <!-- ===================== NAVIGATION ===================== -->
-<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-navy backdrop-blur-md border-b border-white/10 transition-all duration-300">
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white backdrop-blur-md border-b border-gray-200 transition-all duration-300">
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10 py-3 lg:py-4 flex items-center justify-between gap-2 lg:gap-6">
-        <a href="#hero" class="text-gray-200 font-bold text-sm min-[360px]:text-base min-[390px]:text-lg sm:text-2xl lg:text-xl min-[1200px]:text-3xl tracking-tight whitespace-nowrap">
+        <a href="#hero" class="text-navy font-bold text-sm min-[360px]:text-base min-[390px]:text-lg sm:text-2xl lg:text-xl min-[1200px]:text-3xl tracking-tight whitespace-nowrap">
             Mohammad Rashad Nadeer Kutty
         </a>
 
         <!-- Desktop -->
         <div class="hidden lg:flex items-center gap-8 whitespace-nowrap">
-            <a href="#about"          class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">About</a>
-            <a href="#skills"         class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Skills</a>
-            <a href="#experience"     class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Experience</a>
-            <a href="#certifications" class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Certifications</a>
+            <a href="#about"          class="nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">About</a>
+            <a href="#skills"         class="nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Skills</a>
+            <a href="#experience"     class="nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Experience</a>
+            <a href="#certifications" class="nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Certifications</a>
             <!-- Blog hidden until content is ready -->
-            <a href="learn.html"      class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Learning Hub</a>
-            <a href="#contact" class="bg-accent hover:bg-blue-700 text-white text-sm font-semibold px-5 py-2 rounded-lg transition-colors">Contact</a>
+            <a href="learn.html"      class="nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Learning Hub</a>
+            <a href="#contact" class="bg-accent hover:bg-accent-hover text-navy text-sm font-semibold px-5 py-2 rounded-lg transition-colors">Contact</a>
         </div>
 
         <!-- Mobile toggle -->
-        <button id="menu-btn" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Toggle menu">
+        <button id="menu-btn" class="lg:hidden text-navy p-2 rounded-lg hover:bg-gray-100 transition-colors" aria-label="Toggle menu">
             <i class="fas fa-bars text-lg"></i>
         </button>
     </div>
 
     <!-- Mobile menu -->
-    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10">
-        <div class="px-6 sm:px-10 py-5 flex flex-col gap-4 bg-navy">
-            <a href="#about"          class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">About</a>
-            <a href="#skills"         class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Skills</a>
-            <a href="#experience"     class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Experience</a>
-            <a href="#certifications" class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Certifications</a>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-200">
+        <div class="px-6 sm:px-10 py-5 flex flex-col gap-4 bg-white">
+            <a href="#about"          class="mobile-nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">About</a>
+            <a href="#skills"         class="mobile-nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Skills</a>
+            <a href="#experience"     class="mobile-nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Experience</a>
+            <a href="#certifications" class="mobile-nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Certifications</a>
             <!-- Blog hidden until content is ready -->
-            <a href="learn.html"      class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Learning Hub</a>
-            <a href="#contact"        class="mobile-nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors">Contact</a>
+            <a href="learn.html"      class="mobile-nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Learning Hub</a>
+            <a href="#contact"        class="mobile-nav-link text-gray-700 hover:text-accent-deep text-sm font-medium transition-colors">Contact</a>
         </div>
     </div>
 </nav>
@@ -300,53 +300,53 @@
     <!-- Secondary glow — lower right -->
     <div class="absolute bottom-0 right-0 w-[500px] h-[400px] bg-teal/6 rounded-full blur-[100px] pointer-events-none translate-x-1/4 translate-y-1/4"></div>
     <!-- Bottom fade -->
-    <div class="absolute bottom-0 left-0 right-0 h-20 min-[1200px]:h-40 bg-gradient-to-t from-surface to-transparent pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 right-0 h-20 min-[1200px]:h-40 bg-gradient-to-t from-warm to-transparent pointer-events-none"></div>
 
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10 py-32 relative z-10 w-full">
         <div class="max-w-3xl">
             <!-- Status badge -->
-            <div class="inline-flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-10">
+            <div class="inline-flex items-center gap-2.5 bg-white border border-gray-200 rounded-full px-4 py-2 mb-10">
                 <span class="w-2 h-2 bg-teal rounded-full animate-pulse"></span>
-                <span class="text-gray-300 text-sm">Open to new opportunities &nbsp;·&nbsp; Dubai, UAE</span>
+                <span class="text-gray-700 text-sm">Open to new opportunities &nbsp;·&nbsp; Dubai, UAE</span>
             </div>
 
-            <h1 class="text-4xl min-[390px]:text-5xl md:text-6xl lg:text-[4.25rem] font-extrabold text-gray-100 leading-[1.1] mb-6 tracking-tight">
+            <h1 class="text-4xl min-[390px]:text-5xl md:text-6xl lg:text-[4.25rem] font-extrabold text-navy leading-[1.1] mb-6 tracking-tight">
                 Turning <span class="gradient-accent">Requirements</span><br class="hidden sm:block" />
                 Into Working Solutions
             </h1>
 
-            <p class="text-lg md:text-xl text-gray-300 leading-relaxed mb-3 max-w-2xl">
+            <p class="text-lg md:text-xl text-gray-700 leading-relaxed mb-3 max-w-2xl">
                 CBAP-certified Implementation &amp; Support Lead with 10+ years delivering solutions across healthcare systems, enterprise platforms, and complex business environments.
             </p>
-            <p class="text-gray-400 leading-relaxed mb-10 max-w-xl">
+            <p class="text-gray-600 leading-relaxed mb-10 max-w-xl">
                 Experienced across the full lifecycle, covering requirements gathering and documentation through implementation, testing, and production support. I bring clarity to business needs and ensure solutions are delivered accurately and perform reliably.
             </p>
 
             <div class="flex flex-wrap gap-4">
-                <a href="#experience" class="bg-accent hover:bg-blue-700 text-white px-8 py-3.5 rounded-lg font-semibold transition-all duration-200 hover:shadow-xl hover:shadow-accent/20 hover:-translate-y-0.5">
+                <a href="#experience" class="bg-accent hover:bg-accent-hover text-navy px-8 py-3.5 rounded-lg font-semibold transition-all duration-200 hover:shadow-xl hover:shadow-accent/20 hover:-translate-y-0.5">
                     View Experience
                 </a>
-                <a href="#contact" class="border border-white/20 hover:border-accent/60 hover:bg-accent/10 text-gray-200 px-8 py-3.5 rounded-lg font-semibold transition-all duration-200">
+                <a href="#contact" class="border border-gray-300 hover:border-accent/60 hover:bg-accent/10 text-navy px-8 py-3.5 rounded-lg font-semibold transition-all duration-200">
                     Contact Me
                 </a>
             </div>
 
             <!-- Stats row -->
-            <div class="grid grid-cols-2 gap-x-6 gap-y-8 sm:flex sm:flex-wrap sm:gap-0 mt-16 pt-12 border-t border-white/10">
+            <div class="grid grid-cols-2 gap-x-6 gap-y-8 sm:flex sm:flex-wrap sm:gap-0 mt-16 pt-12 border-t border-gray-200">
                 <div class="stat-item sm:pr-6 md:pr-10">
-                    <div class="text-3xl font-bold text-gray-100">10<span class="text-accent">+</span></div>
+                    <div class="text-3xl font-bold text-navy">10<span class="text-accent-deep">+</span></div>
                     <div class="text-gray-500 text-sm mt-1">Years Experience</div>
                 </div>
                 <div class="stat-item sm:pr-6 md:pr-10">
-                    <div class="text-3xl font-bold text-gray-100">20<span class="text-accent">+</span></div>
+                    <div class="text-3xl font-bold text-navy">20<span class="text-accent-deep">+</span></div>
                     <div class="text-gray-500 text-sm mt-1">Projects Delivered</div>
                 </div>
                 <div class="stat-item sm:pr-6 md:pr-10">
-                    <div class="text-3xl font-bold text-gray-100">5<span class="text-accent">+</span></div>
+                    <div class="text-3xl font-bold text-navy">5<span class="text-accent-deep">+</span></div>
                     <div class="text-gray-500 text-sm mt-1">Industries</div>
                 </div>
                 <div class="stat-item">
-                    <div class="text-3xl font-bold text-gray-100">CBAP</div>
+                    <div class="text-3xl font-bold text-navy">CBAP</div>
                     <div class="text-gray-500 text-sm mt-1">Certified</div>
                 </div>
             </div>
@@ -368,7 +368,7 @@
                          alt="Rashad Nadeer — Implementation &amp; Support Lead, Dubai"
                          class="w-full rounded-2xl shadow-2xl object-cover block" style="aspect-ratio:4/5; object-position:48% 32%;" />
                     <!-- Floating stat badge -->
-                    <div class="absolute -bottom-5 -right-5 bg-accent text-white px-6 py-4 rounded-xl shadow-xl text-center">
+                    <div class="absolute -bottom-5 -right-5 bg-accent text-navy px-6 py-4 rounded-xl shadow-xl text-center">
                         <div class="text-2xl font-extrabold leading-none">10+</div>
                         <div class="text-xs opacity-80 mt-0.5 font-medium">Years in BA</div>
                     </div>
@@ -377,7 +377,7 @@
 
             <!-- Content col -->
             <div class="fade-in">
-                <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">About Me</div>
+                <div class="eyebrow text-accent-deep text-sm font-semibold uppercase tracking-widest mb-3">About Me</div>
                 <h2 class="text-4xl font-extrabold text-navy leading-tight mb-6">
                     Analytical Thinking.<br />Business Impact.
                 </h2>
@@ -397,7 +397,7 @@
                 <div class="grid grid-cols-2 gap-4 mt-8">
                     <div class="flex items-start gap-3 p-3 rounded-xl bg-surface border border-gray-100">
                         <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
-                            <i class="fas fa-chart-bar text-accent text-xs"></i>
+                            <i class="fas fa-chart-bar text-accent-deep text-xs"></i>
                         </div>
                         <div>
                             <div class="font-semibold text-navy text-sm">Analytical Thinking</div>
@@ -406,7 +406,7 @@
                     </div>
                     <div class="flex items-start gap-3 p-3 rounded-xl bg-surface border border-gray-100">
                         <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
-                            <i class="fas fa-users text-accent text-xs"></i>
+                            <i class="fas fa-users text-accent-deep text-xs"></i>
                         </div>
                         <div>
                             <div class="font-semibold text-navy text-sm">Stakeholder Management</div>
@@ -415,7 +415,7 @@
                     </div>
                     <div class="flex items-start gap-3 p-3 rounded-xl bg-surface border border-gray-100">
                         <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
-                            <i class="fas fa-cogs text-accent text-xs"></i>
+                            <i class="fas fa-cogs text-accent-deep text-xs"></i>
                         </div>
                         <div>
                             <div class="font-semibold text-navy text-sm">Process Optimisation</div>
@@ -424,7 +424,7 @@
                     </div>
                     <div class="flex items-start gap-3 p-3 rounded-xl bg-surface border border-gray-100">
                         <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
-                            <i class="fas fa-lightbulb text-accent text-xs"></i>
+                            <i class="fas fa-lightbulb text-accent-deep text-xs"></i>
                         </div>
                         <div>
                             <div class="font-semibold text-navy text-sm">Product Thinking</div>
@@ -440,7 +440,7 @@
                         <i class="fas fa-download"></i> Download CV
                     </a>
                     <a href="https://www.linkedin.com/in/rashadnadeer/" target="_blank" rel="noopener noreferrer"
-                       class="inline-flex items-center gap-2 border border-gray-200 hover:border-accent text-navy hover:text-accent px-6 py-3 rounded-lg font-semibold text-sm transition-colors">
+                       class="inline-flex items-center gap-2 border border-gray-200 hover:border-accent text-navy hover:text-accent-deep px-6 py-3 rounded-lg font-semibold text-sm transition-colors">
                         <i class="fab fa-linkedin"></i> LinkedIn Profile
                     </a>
                 </div>
@@ -454,7 +454,7 @@
 <section id="skills" class="py-28 bg-surface">
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
-            <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Expertise</div>
+            <div class="eyebrow text-accent-deep text-sm font-semibold uppercase tracking-widest mb-3">Expertise</div>
             <h2 class="text-4xl font-extrabold text-navy">Skills & Capabilities</h2>
             <p class="text-gray-500 mt-4 max-w-xl mx-auto text-[15px]">A structured view of what I actually do, from requirements to release.</p>
         </div>
@@ -462,11 +462,11 @@
         <!-- Skills carousel -->
         <div class="relative fade-in">
             <button id="sCarouselPrev" aria-label="Previous skill"
-                class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-white hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
+                class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-navy hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
                 <i class="fas fa-chevron-left text-sm"></i>
             </button>
             <button id="sCarouselNext" aria-label="Next skill"
-                class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-white hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
+                class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-navy hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
                 <i class="fas fa-chevron-right text-sm"></i>
             </button>
             <div class="overflow-hidden">
@@ -475,7 +475,7 @@
                     <!-- BA & Documentation -->
                     <div class="flex-none w-full md:w-[calc(33.333%-1rem)] bg-white rounded-2xl p-6 border border-gray-100 shadow-sm card-glow">
                         <div class="w-11 h-11 bg-accent/10 rounded-xl flex items-center justify-center mb-5">
-                            <i class="fas fa-file-alt text-accent"></i>
+                            <i class="fas fa-file-alt text-accent-deep"></i>
                         </div>
                         <h3 class="font-bold text-navy mb-4 text-[15px]">Business Analysis &amp; Documentation</h3>
                         <ul class="space-y-2.5 text-sm text-gray-600">
@@ -554,17 +554,17 @@
 
                     <!-- Leadership & Domain -->
                     <div class="flex-none w-full md:w-[calc(33.333%-1rem)] bg-white rounded-2xl p-6 border border-gray-100 shadow-sm card-glow">
-                        <div class="w-11 h-11 bg-indigo-100 rounded-xl flex items-center justify-center mb-5">
-                            <i class="fas fa-users text-indigo-500"></i>
+                        <div class="w-11 h-11 bg-emerald-100 rounded-xl flex items-center justify-center mb-5">
+                            <i class="fas fa-users text-emerald-700"></i>
                         </div>
                         <h3 class="font-bold text-navy mb-4 text-[15px]">Leadership &amp; Domain</h3>
                         <ul class="space-y-2.5 text-sm text-gray-600">
-                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-indigo-400 rounded-full flex-shrink-0"></span>Implementation Team Lead</li>
-                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-indigo-400 rounded-full flex-shrink-0"></span>Cross-functional Team Management</li>
-                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-indigo-400 rounded-full flex-shrink-0"></span>Revenue Cycle Management (RCM)</li>
-                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-indigo-400 rounded-full flex-shrink-0"></span>Government Technology</li>
-                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-indigo-400 rounded-full flex-shrink-0"></span>Enterprise Software (Middle East)</li>
-                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-indigo-400 rounded-full flex-shrink-0"></span>Supply Chain &amp; BPO</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full flex-shrink-0"></span>Implementation Team Lead</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full flex-shrink-0"></span>Cross-functional Team Management</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full flex-shrink-0"></span>Revenue Cycle Management (RCM)</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full flex-shrink-0"></span>Government Technology</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full flex-shrink-0"></span>Enterprise Software (Middle East)</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full flex-shrink-0"></span>Supply Chain &amp; BPO</li>
                         </ul>
                     </div>
 
@@ -579,7 +579,7 @@
 <section id="experience" class="py-28 bg-warm">
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
-            <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Career</div>
+            <div class="eyebrow text-accent-deep text-sm font-semibold uppercase tracking-widest mb-3">Career</div>
             <h2 class="text-4xl font-extrabold text-navy">Professional Experience</h2>
             <p class="text-gray-500 mt-4 max-w-xl mx-auto text-[15px]">10+ years across healthcare technology, enterprise application support, and technical business analysis.</p>
         </div>
@@ -589,7 +589,7 @@
             <!-- Work Experience -->
             <div>
                 <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-8 flex items-center gap-2">
-                    <i class="fas fa-briefcase text-accent"></i>&nbsp;Work Experience
+                    <i class="fas fa-briefcase text-accent-deep"></i>&nbsp;Work Experience
                 </h3>
                 <div class="space-y-6">
 
@@ -604,10 +604,10 @@
                                     <h4 class="font-bold text-navy text-[15px]">Implementation &amp; Support Lead</h4>
                                     <span class="bg-teal/10 text-teal text-[10px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full flex-shrink-0">Current</span>
                                 </div>
-                                <div class="text-accent font-semibold text-sm mb-0.5">
+                                <div class="text-accent-deep font-semibold text-sm mb-0.5">
                                     Centaur Software
                                     <a href="https://centaursoftware.com" target="_blank" rel="noopener noreferrer"
-                                       class="text-gray-400 font-normal hover:text-accent transition-colors ml-1 text-xs">
+                                       class="text-gray-400 font-normal hover:text-accent-deep transition-colors ml-1 text-xs">
                                         centaursoftware.com <i class="fas fa-external-link-alt text-[9px]"></i>
                                     </a>
                                 </div>
@@ -661,19 +661,19 @@
                             <!-- Top tier: role at Conduent -->
                             <div class="p-5 border-b border-gray-100">
                                 <h4 class="font-bold text-navy text-[15px] mb-0.5">Technical Business Analyst</h4>
-                                <div class="text-accent font-semibold text-sm mb-0.5">Conduent</div>
+                                <div class="text-accent-deep font-semibold text-sm mb-0.5">Conduent</div>
                                 <div class="text-gray-400 text-xs mb-4">Oct 2022 to Dec 2024 &nbsp;·&nbsp; Remote</div>
                                 <ul class="space-y-2.5">
                                     <li class="flex items-start gap-2 text-sm text-gray-600 leading-snug">
-                                        <i class="fas fa-check-circle text-accent mt-0.5 flex-shrink-0 text-xs"></i>
+                                        <i class="fas fa-check-circle text-accent-deep mt-0.5 flex-shrink-0 text-xs"></i>
                                         Developed technical documentation and supported system integration initiatives across multiple projects.
                                     </li>
                                     <li class="flex items-start gap-2 text-sm text-gray-600 leading-snug">
-                                        <i class="fas fa-check-circle text-accent mt-0.5 flex-shrink-0 text-xs"></i>
+                                        <i class="fas fa-check-circle text-accent-deep mt-0.5 flex-shrink-0 text-xs"></i>
                                         Worked on data mapping, interface analysis, and workflow understanding to ensure accurate and efficient system behaviour.
                                     </li>
                                     <li class="flex items-start gap-2 text-sm text-gray-600 leading-snug">
-                                        <i class="fas fa-check-circle text-accent mt-0.5 flex-shrink-0 text-xs"></i>
+                                        <i class="fas fa-check-circle text-accent-deep mt-0.5 flex-shrink-0 text-xs"></i>
                                         Collaborated with distributed teams across regions to deliver structured solutions.
                                     </li>
                                 </ul>
@@ -771,7 +771,7 @@
             <!-- Education -->
             <div>
                 <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-8 flex items-center gap-2">
-                    <i class="fas fa-graduation-cap text-accent"></i>&nbsp;Education
+                    <i class="fas fa-graduation-cap text-accent-deep"></i>&nbsp;Education
                 </h3>
                 <div class="space-y-5">
 
@@ -783,7 +783,7 @@
                                 <h4 class="font-bold text-navy text-[15px]">Bachelor of Computer Applications (BCA)</h4>
                                 <span class="bg-teal/10 text-teal text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full flex-shrink-0">Current</span>
                             </div>
-                            <div class="text-accent font-semibold text-sm mt-1">Indira Gandhi National Open University</div>
+                            <div class="text-accent-deep font-semibold text-sm mt-1">Indira Gandhi National Open University</div>
                             <div class="text-gray-400 text-xs mt-1">Jan 2025 to Present</div>
                         </div>
                     </div>
@@ -792,7 +792,7 @@
                         <div class="tl-dot bg-gray-300"></div>
                         <div class="bg-surface rounded-xl p-5 border border-gray-100 ml-1">
                             <h4 class="font-bold text-navy text-[15px]">MBA in Healthcare Management and Marketing</h4>
-                            <div class="text-accent font-semibold text-sm mt-1">Bangalore University</div>
+                            <div class="text-accent-deep font-semibold text-sm mt-1">Bangalore University</div>
                             <div class="text-gray-400 text-xs mt-1">2014 to 2016</div>
                         </div>
                     </div>
@@ -801,7 +801,7 @@
                         <div class="tl-dot bg-gray-300"></div>
                         <div class="bg-surface rounded-xl p-5 border border-gray-100 ml-1">
                             <h4 class="font-bold text-navy text-[15px]">Bachelor of Commerce</h4>
-                            <div class="text-accent font-semibold text-sm mt-1">Mahatma Gandhi University</div>
+                            <div class="text-accent-deep font-semibold text-sm mt-1">Mahatma Gandhi University</div>
                             <div class="text-gray-400 text-xs mt-1">2010 to 2013</div>
                         </div>
                     </div>
@@ -810,7 +810,7 @@
                         <div class="tl-dot bg-gray-300"></div>
                         <div class="bg-surface rounded-xl p-5 border border-gray-100 ml-1">
                             <h4 class="font-bold text-navy text-[15px]">High School Diploma</h4>
-                            <div class="text-accent font-semibold text-sm mt-1">International Indian School, Jeddah</div>
+                            <div class="text-accent-deep font-semibold text-sm mt-1">International Indian School, Jeddah</div>
                             <div class="text-gray-400 text-xs mt-1">Graduated 2010</div>
                         </div>
                     </div>
@@ -825,7 +825,7 @@
 <section id="certifications" class="py-28 bg-surface">
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
-            <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Credentials</div>
+            <div class="eyebrow text-accent-deep text-sm font-semibold uppercase tracking-widest mb-3">Credentials</div>
             <h2 class="text-4xl font-extrabold text-navy">Certifications</h2>
             <p class="text-gray-500 mt-4 max-w-xl mx-auto text-[15px]">Professional credentials and ongoing learning that validate expertise and a commitment to growth.</p>
         </div>
@@ -845,7 +845,7 @@
                 <div class="text-xs text-gray-400 mt-3">Issued Jul 2024 · Expires Jul 2027</div>
                 <a href="https://badges.iiba.org/6f69e0ae-cfc6-4f4f-9c8b-096fcb062a9e"
                    target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-1.5 text-accent text-sm font-semibold mt-4 hover:underline">
+                   class="inline-flex items-center gap-1.5 text-accent-deep text-sm font-semibold mt-4 hover:underline">
                     Verify Badge <i class="fas fa-external-link-alt text-xs"></i>
                 </a>
             </div>
@@ -855,7 +855,7 @@
                 <div class="flex items-center gap-4 mb-5">
                     <img src="assets/certificates/cspo.jpeg" alt="CSPO Badge" class="w-16 h-16 object-contain rounded-xl border border-gray-100 shadow-sm flex-shrink-0">
                     <div>
-                        <div class="text-[10px] font-bold uppercase tracking-widest text-accent mb-0.5">Scrum Alliance</div>
+                        <div class="text-[10px] font-bold uppercase tracking-widest text-accent-deep mb-0.5">Scrum Alliance</div>
                         <h3 class="font-extrabold text-navy text-lg leading-tight">CSPO</h3>
                     </div>
                 </div>
@@ -896,7 +896,7 @@
 
         <!-- Section header -->
         <div class="text-center mb-16 fade-in">
-            <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Social Proof</div>
+            <div class="eyebrow text-accent-deep text-sm font-semibold uppercase tracking-widest mb-3">Social Proof</div>
             <h2 class="text-4xl font-extrabold text-navy">What Colleagues Say</h2>
             <p class="text-gray-500 mt-4 max-w-xl mx-auto text-[15px]">
                 Verified LinkedIn recommendations from colleagues, leads, and cross-functional collaborators.
@@ -907,11 +907,11 @@
         <div class="relative fade-in">
             <!-- Prev / Next buttons -->
             <button id="tCarouselPrev" aria-label="Previous"
-                class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-white hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
+                class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-navy hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
                 <i class="fas fa-chevron-left text-sm"></i>
             </button>
             <button id="tCarouselNext" aria-label="Next"
-                class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-white hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
+                class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-5 z-10 w-10 h-10 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-navy hover:bg-accent hover:text-navy hover:border-accent transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed">
                 <i class="fas fa-chevron-right text-sm"></i>
             </button>
 
@@ -950,23 +950,23 @@
                     <div data-nosnippet class="flex-none w-full md:w-[calc(33.333%-1rem)] bg-white rounded-2xl border border-gray-100 shadow-sm flex flex-col overflow-hidden">
                         <div class="h-1 w-full bg-accent rounded-t-2xl"></div>
                         <div class="p-7 flex flex-col flex-1">
-                            <div class="text-accent/20 text-5xl font-serif leading-none mb-3 select-none">&ldquo;</div>
+                            <div class="text-accent-deep/20 text-5xl font-serif leading-none mb-3 select-none">&ldquo;</div>
                             <p class="text-dark text-[14px] leading-relaxed italic flex-1 -mt-3">
                                 "Rashad demonstrated exceptional technical expertise and attention to detail, particularly in HL7 integrations, data mapping, and system workflows. His structured approach and collaborative mindset made him a key contributor to project success."
                             </p>
                             <div class="mt-5 mb-5">
-                                <span class="inline-flex items-center gap-1.5 bg-accent/8 border border-accent/15 text-accent text-[11px] font-semibold px-3 py-1 rounded-full">
+                                <span class="inline-flex items-center gap-1.5 bg-accent/8 border border-accent/15 text-accent-deep text-[11px] font-semibold px-3 py-1 rounded-full">
                                     <i class="fas fa-project-diagram text-[9px]"></i>
                                     Delaware State (Maven) Project · Conduent
                                 </span>
                             </div>
                             <div class="border-t border-gray-100 pt-5">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold text-xs flex-shrink-0">AJ</div>
+                                    <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent-deep font-bold text-xs flex-shrink-0">AJ</div>
                                     <div>
                                         <div class="font-bold text-navy text-sm leading-tight">Austin Jones</div>
                                         <div class="text-gray-500 text-xs mt-0.5">App Dev &amp; Support Engineer I</div>
-                                        <div class="text-accent text-xs font-medium">Conduent</div>
+                                        <div class="text-accent-deep text-xs font-medium">Conduent</div>
                                     </div>
                                 </div>
                             </div>
@@ -1064,8 +1064,8 @@
         <!-- LinkedIn CTA -->
         <div class="text-center mt-10 fade-in">
             <a href="https://www.linkedin.com/in/rashadnadeer/" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-2 border border-gray-200 hover:border-accent text-navy hover:text-accent px-6 py-3 rounded-lg font-semibold text-sm transition-colors">
-                <i class="fab fa-linkedin text-accent"></i> View all recommendations on LinkedIn
+               class="inline-flex items-center gap-2 border border-gray-200 hover:border-accent text-navy hover:text-accent-deep px-6 py-3 rounded-lg font-semibold text-sm transition-colors">
+                <i class="fab fa-linkedin text-accent-deep"></i> View all recommendations on LinkedIn
             </a>
         </div>
     </div>
@@ -1076,7 +1076,7 @@
 <section id="blog" class="py-28 bg-surface" style="display:none">
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div class="text-center mb-16 fade-in">
-            <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Insights</div>
+            <div class="eyebrow text-accent-deep text-sm font-semibold uppercase tracking-widest mb-3">Insights</div>
             <h2 class="text-4xl font-extrabold text-navy">Thoughts & Writing</h2>
             <p class="text-gray-500 mt-4 max-w-xl mx-auto text-[15px]">Practical insights on business analysis, product thinking, and professional growth.</p>
         </div>
@@ -1086,15 +1086,15 @@
 
             <!-- Article card: sample -->
             <a href="blog-post.html" class="fade-in bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden group">
-                <div class="h-1.5 w-full bg-gradient-to-r from-accent to-indigo-400"></div>
+                <div class="h-1.5 w-full bg-gradient-to-r from-accent to-accent-hover"></div>
                 <div class="p-7 flex flex-col flex-1">
                     <div class="flex items-center gap-2 mb-4">
-                        <span class="bg-accent/10 text-accent text-[11px] font-semibold px-2.5 py-1 rounded-full">Business Analysis</span>
+                        <span class="bg-accent/10 text-accent-deep text-[11px] font-semibold px-2.5 py-1 rounded-full">Business Analysis</span>
                         <span class="text-gray-400 text-[11px]">April 2026</span>
                     </div>
-                    <h3 class="font-extrabold text-navy text-lg leading-snug mb-3 group-hover:text-accent transition-colors">Your First Article Title</h3>
+                    <h3 class="font-extrabold text-navy text-lg leading-snug mb-3 group-hover:text-accent-deep transition-colors">Your First Article Title</h3>
                     <p class="text-gray-500 text-sm leading-relaxed flex-1">A short preview of what this article covers. One or two sentences that make the reader want to click through.</p>
-                    <div class="flex items-center gap-1.5 text-accent text-sm font-semibold mt-5">
+                    <div class="flex items-center gap-1.5 text-accent-deep text-sm font-semibold mt-5">
                         Read article <i class="fas fa-arrow-right text-xs transition-transform duration-200 group-hover:translate-x-1"></i>
                     </div>
                 </div>
@@ -1103,14 +1103,14 @@
             <!-- Coming soon card -->
             <div class="fade-in bg-surface rounded-2xl border border-dashed border-gray-300 p-7 flex flex-col items-center justify-center text-center">
                 <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-4 shadow-sm">
-                    <i class="fas fa-pen-nib text-accent"></i>
+                    <i class="fas fa-pen-nib text-accent-deep"></i>
                 </div>
                 <h3 class="font-bold text-navy mb-2">More Coming Soon</h3>
                 <p class="text-gray-400 text-sm leading-relaxed mb-5">Articles on BA best practices, healthcare IT, and career growth.</p>
                 <div class="flex gap-2 max-w-xs w-full">
                     <input type="email" id="notify-email" placeholder="your@email.com"
                         class="flex-1 border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-accent text-gray-700 transition-colors min-w-0" />
-                    <button onclick="handleNotify()" class="bg-accent hover:bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors flex-shrink-0">
+                    <button onclick="handleNotify()" class="bg-accent hover:bg-accent-hover text-navy px-4 py-2 rounded-lg text-sm font-semibold transition-colors flex-shrink-0">
                         Notify
                     </button>
                 </div>
@@ -1123,13 +1123,13 @@
 
 
 <!-- ===================== CONTACT ===================== -->
-<section id="contact" class="py-28 bg-navy relative overflow-hidden">
+<section id="contact" class="py-28 bg-mint relative overflow-hidden">
     <div class="absolute inset-0 dot-grid opacity-50"></div>
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10 relative z-10">
         <div class="text-center mb-16 fade-in">
-            <div class="eyebrow text-accent text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</div>
-            <h2 class="text-4xl font-extrabold text-white">Let's Talk</h2>
-            <p class="text-gray-400 mt-4 max-w-xl mx-auto text-[15px]">Whether it's a job opportunity, a collaboration, or just a conversation, I'm always open to connecting with the right people.</p>
+            <div class="eyebrow text-accent-deep text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</div>
+            <h2 class="text-4xl font-extrabold text-navy">Let's Talk</h2>
+            <p class="text-gray-600 mt-4 max-w-xl mx-auto text-[15px]">Whether it's a job opportunity, a collaboration, or just a conversation, I'm always open to connecting with the right people.</p>
         </div>
 
         <div class="grid lg:grid-cols-5 gap-10 max-w-6xl mx-auto">
@@ -1137,11 +1137,11 @@
             <!-- Contact info -->
             <div class="lg:col-span-2 fade-in space-y-8">
                 <div>
-                    <h3 class="text-white font-bold mb-5 text-sm uppercase tracking-wider">Contact Details</h3>
+                    <h3 class="text-navy font-bold mb-5 text-sm uppercase tracking-wider">Contact Details</h3>
                     <div class="space-y-4">
                         <a href="mailto:contact@rashadnadeer.com"
-                           class="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
-                            <div class="w-10 h-10 bg-white/5 group-hover:bg-accent rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-200">
+                           class="flex items-center gap-4 text-gray-700 hover:text-accent-deep transition-colors group">
+                            <div class="w-10 h-10 bg-accent/10 group-hover:bg-accent rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-200">
                                 <i class="fas fa-envelope text-sm"></i>
                             </div>
                             <div>
@@ -1150,8 +1150,8 @@
                             </div>
                         </a>
                         <a href="tel:+971568953159"
-                           class="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
-                            <div class="w-10 h-10 bg-white/5 group-hover:bg-accent rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-200">
+                           class="flex items-center gap-4 text-gray-700 hover:text-accent-deep transition-colors group">
+                            <div class="w-10 h-10 bg-accent/10 group-hover:bg-accent rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-200">
                                 <i class="fas fa-phone text-sm"></i>
                             </div>
                             <div>
@@ -1159,8 +1159,8 @@
                                 <div class="text-sm">+971 56 895 3159</div>
                             </div>
                         </a>
-                        <div class="flex items-center gap-4 text-gray-300">
-                            <div class="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <div class="flex items-center gap-4 text-gray-700">
+                            <div class="w-10 h-10 bg-accent/10 rounded-xl flex items-center justify-center flex-shrink-0">
                                 <i class="fas fa-map-marker-alt text-sm"></i>
                             </div>
                             <div>
@@ -1171,23 +1171,23 @@
                     </div>
                 </div>
 
-                <div class="border-t border-white/10 pt-6">
-                    <h3 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Connect</h3>
+                <div class="border-t border-gray-200 pt-6">
+                    <h3 class="text-navy font-bold mb-4 text-sm uppercase tracking-wider">Connect</h3>
                     <div class="flex gap-3">
                         <a href="https://www.linkedin.com/in/rashadnadeer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
-                           class="w-10 h-10 bg-white/5 hover:bg-accent rounded-xl flex items-center justify-center text-gray-400 hover:text-white transition-all duration-200">
+                           class="w-10 h-10 bg-accent/10 hover:bg-accent rounded-xl flex items-center justify-center text-gray-600 hover:text-navy transition-all duration-200">
                             <i class="fab fa-linkedin"></i>
                         </a>
                         <a href="https://x.com/rashad_nadeer" target="_blank" rel="noopener noreferrer" aria-label="X"
-                           class="w-10 h-10 bg-white/5 hover:bg-accent rounded-xl flex items-center justify-center text-gray-400 hover:text-white transition-all duration-200">
+                           class="w-10 h-10 bg-accent/10 hover:bg-accent rounded-xl flex items-center justify-center text-gray-600 hover:text-navy transition-all duration-200">
                             <i class="fab fa-x-twitter"></i>
                         </a>
                         <a href="https://www.instagram.com/rashad.nadeer/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-                           class="w-10 h-10 bg-white/5 hover:bg-accent rounded-xl flex items-center justify-center text-gray-400 hover:text-white transition-all duration-200">
+                           class="w-10 h-10 bg-accent/10 hover:bg-accent rounded-xl flex items-center justify-center text-gray-600 hover:text-navy transition-all duration-200">
                             <i class="fab fa-instagram"></i>
                         </a>
                         <a href="https://www.facebook.com/rashad.nadeer1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
-                           class="w-10 h-10 bg-white/5 hover:bg-accent rounded-xl flex items-center justify-center text-gray-400 hover:text-white transition-all duration-200">
+                           class="w-10 h-10 bg-accent/10 hover:bg-accent rounded-xl flex items-center justify-center text-gray-600 hover:text-navy transition-all duration-200">
                             <i class="fab fa-facebook"></i>
                         </a>
                     </div>
@@ -1197,9 +1197,9 @@
                 <div class="border border-teal/20 bg-teal/5 rounded-xl p-5">
                     <div class="flex items-center gap-3 mb-2">
                         <i class="fas fa-calendar-alt text-teal"></i>
-                        <span class="text-white font-semibold text-sm">Book a Call</span>
+                        <span class="text-navy font-semibold text-sm">Book a Call</span>
                     </div>
-                    <p class="text-gray-400 text-xs leading-relaxed">Schedule a 30-minute intro call for job opportunities, consulting enquiries, or career conversations.</p>
+                    <p class="text-gray-600 text-xs leading-relaxed">Schedule a 30-minute intro call for job opportunities, consulting enquiries, or career conversations.</p>
                     <button onclick="Calendly.initPopupWidget({url:'https://calendly.com/rashadnadeer/30min'});return false;"
                             class="mt-3 inline-flex items-center gap-1.5 bg-teal hover:bg-teal/90 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-colors duration-200">
                         <i class="fas fa-calendar-check text-[10px]"></i> Book a 30-min Call
@@ -1210,50 +1210,50 @@
             <!-- Contact form -->
             <div class="lg:col-span-3 fade-in">
                 <form id="contact-form" novalidate
-                      class="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 space-y-5">
+                      class="bg-white backdrop-blur-sm rounded-2xl p-8 border border-gray-200 space-y-5">
                     <div class="grid sm:grid-cols-2 gap-5">
                         <div>
-                            <label for="cf-name" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Full Name</label>
+                            <label for="cf-name" class="block text-gray-600 text-[10px] font-bold mb-2 uppercase tracking-widest">Full Name</label>
                             <input type="text" id="cf-name" required aria-describedby="cf-name-error" placeholder="John Smith"
-                                class="w-full bg-white/5 border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-white placeholder-gray-600 text-sm outline-none transition-colors" />
-                            <p id="cf-name-error" class="hidden mt-2 text-red-400 text-xs"></p>
+                                class="w-full bg-white border border-gray-200 focus:border-accent rounded-xl px-4 py-3 text-navy placeholder-gray-400 text-sm outline-none transition-colors" />
+                            <p id="cf-name-error" class="hidden mt-2 text-red-600 text-xs"></p>
                         </div>
                         <div>
-                            <label for="cf-email" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Email Address</label>
+                            <label for="cf-email" class="block text-gray-600 text-[10px] font-bold mb-2 uppercase tracking-widest">Email Address</label>
                             <input type="email" id="cf-email" required aria-describedby="cf-email-error" placeholder="john@company.com"
-                                class="w-full bg-white/5 border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-white placeholder-gray-600 text-sm outline-none transition-colors" />
-                            <p id="cf-email-error" class="hidden mt-2 text-red-400 text-xs"></p>
+                                class="w-full bg-white border border-gray-200 focus:border-accent rounded-xl px-4 py-3 text-navy placeholder-gray-400 text-sm outline-none transition-colors" />
+                            <p id="cf-email-error" class="hidden mt-2 text-red-600 text-xs"></p>
                         </div>
                     </div>
                     <div>
-                        <label for="cf-subject" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Subject</label>
+                        <label for="cf-subject" class="block text-gray-600 text-[10px] font-bold mb-2 uppercase tracking-widest">Subject</label>
                         <select id="cf-subject" required aria-describedby="cf-subject-error"
-                            class="w-full bg-navy border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-sm outline-none transition-colors"
-                            style="color: #9ca3af;">
+                            class="w-full bg-white border border-gray-200 focus:border-accent rounded-xl px-4 py-3 text-sm outline-none transition-colors"
+                            style="color: #6b7280;">
                             <option value="" disabled selected style="color:#6b7280">Select a subject</option>
-                            <option value="Job Opportunity"      style="color:#f9fafb">Job Opportunity</option>
-                            <option value="Freelance / Consulting" style="color:#f9fafb">Freelance / Consulting</option>
-                            <option value="Collaboration"        style="color:#f9fafb">Collaboration</option>
-                            <option value="General Enquiry"      style="color:#f9fafb">General Enquiry</option>
+                            <option value="Job Opportunity"      style="color:#111827">Job Opportunity</option>
+                            <option value="Freelance / Consulting" style="color:#111827">Freelance / Consulting</option>
+                            <option value="Collaboration"        style="color:#111827">Collaboration</option>
+                            <option value="General Enquiry"      style="color:#111827">General Enquiry</option>
                         </select>
-                        <p id="cf-subject-error" class="hidden mt-2 text-red-400 text-xs"></p>
+                        <p id="cf-subject-error" class="hidden mt-2 text-red-600 text-xs"></p>
                     </div>
                     <div>
-                        <label for="cf-message" class="block text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-widest">Message</label>
+                        <label for="cf-message" class="block text-gray-600 text-[10px] font-bold mb-2 uppercase tracking-widest">Message</label>
                         <textarea id="cf-message" required aria-describedby="cf-message-error" rows="5"
                             placeholder="Tell me about the opportunity or what you'd like to discuss..."
-                            class="w-full bg-white/5 border border-white/10 focus:border-accent rounded-xl px-4 py-3 text-white placeholder-gray-600 text-sm outline-none transition-colors resize-none"></textarea>
-                        <p id="cf-message-error" class="hidden mt-2 text-red-400 text-xs"></p>
+                            class="w-full bg-white border border-gray-200 focus:border-accent rounded-xl px-4 py-3 text-navy placeholder-gray-400 text-sm outline-none transition-colors resize-none"></textarea>
+                        <p id="cf-message-error" class="hidden mt-2 text-red-600 text-xs"></p>
                     </div>
                     <button type="submit" id="submit-btn"
-                        class="w-full bg-accent hover:bg-blue-700 disabled:opacity-60 disabled:cursor-not-allowed text-white py-3.5 rounded-xl font-bold text-sm transition-all duration-200 hover:shadow-xl hover:shadow-accent/20 flex items-center justify-center gap-2">
+                        class="w-full bg-accent hover:bg-accent-hover disabled:opacity-60 disabled:cursor-not-allowed text-navy py-3.5 rounded-xl font-bold text-sm transition-all duration-200 hover:shadow-xl hover:shadow-accent/20 flex items-center justify-center gap-2">
                         <span id="btn-text">Send Message</span>
                         <i id="btn-icon" class="fas fa-paper-plane text-xs"></i>
                     </button>
                     <div id="form-success" class="hidden text-center py-3 text-teal text-sm font-medium">
                         <i class="fas fa-check-circle mr-2"></i>Thank you for reaching out. I will get back to you shortly.
                     </div>
-                    <div id="form-error" class="hidden text-center py-3 text-red-400 text-sm">
+                    <div id="form-error" class="hidden text-center py-3 text-red-600 text-sm">
                         <i class="fas fa-exclamation-circle mr-2"></i>Something went wrong. Please email me at <a href="mailto:contact@rashadnadeer.com" class="underline">contact@rashadnadeer.com</a>
                     </div>
                 </form>
@@ -1264,13 +1264,13 @@
 
 
 <!-- ===================== FOOTER ===================== -->
-<footer class="bg-navy border-t border-white/10 py-8">
+<footer class="bg-white border-t border-gray-200 py-8">
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div class="text-gray-500 text-sm">&copy; 2026 Rashad Nadeer. All rights reserved.</div>
         <div class="flex items-center gap-6 text-sm">
-            <a href="https://www.linkedin.com/in/rashadnadeer/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-accent transition-colors">LinkedIn</a>
-            <a href="mailto:contact@rashadnadeer.com" class="text-gray-500 hover:text-accent transition-colors">Email</a>
-            <a href="#hero" class="text-gray-500 hover:text-accent transition-colors">Back to top ↑</a>
+            <a href="https://www.linkedin.com/in/rashadnadeer/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-accent-deep transition-colors">LinkedIn</a>
+            <a href="mailto:contact@rashadnadeer.com" class="text-gray-500 hover:text-accent-deep transition-colors">Email</a>
+            <a href="#hero" class="text-gray-500 hover:text-accent-deep transition-colors">Back to top ↑</a>
         </div>
     </div>
 </footer>
