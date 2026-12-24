@@ -44,6 +44,18 @@
             color: #fff;
             box-shadow: 0 4px 14px rgba(79,98,245,0.25);
         }
+        /* Tabs: compact buttons on phones and tablets */
+        .tab-bar .tab-btn { white-space: nowrap; }
+        @media (max-width: 1023px) {
+            .tab-bar .tab-btn { padding-left: 0.75rem; padding-right: 0.75rem; }
+        }
+        @media (max-width: 479px) {
+            .tab-bar .tab-btn { padding-left: 0.25rem; padding-right: 0.25rem; font-size: 0.8125rem; }
+            .tab-bar .tab-btn i, .tab-bar .tab-btn span { display: none; }
+        }
+        @media (max-width: 359px) {
+            .tab-bar .tab-btn { font-size: 0.75rem; }
+        }
         .tab-panel { display: none; }
         .tab-panel.active { display: block; }
 
@@ -100,14 +112,32 @@
 
 <!-- ── NAV ── -->
 <nav class="fixed top-0 left-0 right-0 z-50 bg-navy backdrop-blur-md border-b border-white/10">
-    <div class="max-w-[1400px] mx-auto px-10 py-4 flex items-center justify-between">
-        <a href="index.html" class="text-gray-200 font-bold text-2xl tracking-tight">Mohammad Rashad Nadeer Kutty</a>
-        <div class="flex items-center gap-6">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 py-3 lg:py-4 flex items-center justify-between gap-2 lg:gap-6">
+        <a href="index.html" class="text-gray-200 font-bold text-sm min-[360px]:text-base min-[390px]:text-lg sm:text-2xl tracking-tight whitespace-nowrap">Mohammad Rashad Nadeer Kutty</a>
+        <!-- Desktop -->
+        <div class="hidden lg:flex items-center gap-6 whitespace-nowrap">
             <a href="index.html#about"           class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">About</a>
             <a href="index.html#experience"      class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">Experience</a>
             <a href="index.html#certifications"  class="text-gray-400 hover:text-white text-sm font-medium transition-colors hidden md:block">Certifications</a>
             <a href="learn.html" class="bg-accent text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-indigo-600 transition-colors">Learning Hub</a>
             <a href="index.html#contact" class="border border-white/20 text-gray-300 hover:border-accent hover:text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors hidden md:block">Contact</a>
+        </div>
+
+        <!-- Mobile toggle -->
+        <button id="menu-btn" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Toggle menu">
+            <i class="fas fa-bars text-lg"></i>
+        </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10">
+        <div class="px-6 sm:px-10 py-5 flex flex-col gap-4 bg-navy">
+            <a href="index.html#about" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">About</a>
+            <a href="index.html#skills" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Skills</a>
+            <a href="index.html#experience" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Experience</a>
+            <a href="index.html#certifications" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Certifications</a>
+            <a href="learn.html" class="text-white text-sm font-semibold" aria-current="page">Learning Hub</a>
+            <a href="index.html#contact" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Contact</a>
         </div>
     </div>
 </nav>
@@ -117,30 +147,30 @@
     <div class="absolute top-0 left-0 right-0 h-[2px] hero-stripe"></div>
     <div class="absolute top-0 left-0 w-[600px] h-[500px] bg-accent/8 rounded-full blur-[120px] pointer-events-none -translate-x-1/3 -translate-y-1/3"></div>
     <div class="absolute bottom-0 right-0 w-[400px] h-[300px] bg-teal/6 rounded-full blur-[100px] pointer-events-none translate-x-1/4 translate-y-1/4"></div>
-    <div class="max-w-[1400px] mx-auto px-10 relative z-10">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 relative z-10">
         <div class="inline-flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-8">
             <i class="fas fa-book-open text-accent text-xs"></i>
             <span class="text-gray-300 text-sm">Continuous Learning</span>
         </div>
-        <h1 class="text-5xl font-extrabold text-gray-100 tracking-tight mb-5">Learning Hub</h1>
+        <h1 class="text-4xl min-[390px]:text-5xl font-extrabold text-gray-100 tracking-tight mb-5">Learning Hub</h1>
         <p class="text-gray-400 text-lg max-w-2xl leading-relaxed mb-10">
             A structured view of my ongoing learning across Product Management, Cloud and Support Engineering, and professional skills — turning study into practice.
         </p>
         <!-- Stats -->
-        <div class="flex flex-wrap gap-8 pt-8 border-t border-white/10">
+        <div class="grid grid-cols-2 gap-x-6 gap-y-8 md:flex md:flex-wrap md:gap-8 pt-8 border-t border-white/10">
             <div>
                 <div class="text-2xl font-bold text-gray-100">61</div>
                 <div class="text-gray-500 text-sm mt-0.5">PM Topics</div>
             </div>
-            <div class="pl-8 border-l border-white/10">
+            <div class="md:pl-8 md:border-l border-white/10">
                 <div class="text-2xl font-bold text-gray-100">15+</div>
                 <div class="text-gray-500 text-sm mt-0.5">Technical Topics</div>
             </div>
-            <div class="pl-8 border-l border-white/10">
+            <div class="md:pl-8 md:border-l border-white/10">
                 <div class="text-2xl font-bold text-gray-100">35+</div>
                 <div class="text-gray-500 text-sm mt-0.5">Learning Guides</div>
             </div>
-            <div class="pl-8 border-l border-white/10">
+            <div class="md:pl-8 md:border-l border-white/10">
                 <div class="text-2xl font-bold text-gray-100">12</div>
                 <div class="text-gray-500 text-sm mt-0.5">Professional Templates</div>
             </div>
@@ -149,8 +179,8 @@
 </section>
 
 <!-- ── TABS ── -->
-<div class="bg-warm border-b border-gray-200 sticky top-[65px] z-40">
-    <div class="max-w-[1400px] mx-auto px-10 py-4 flex gap-3">
+<div class="bg-warm border-b border-gray-200 md:sticky top-[65px] z-40">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 py-4 tab-bar grid grid-cols-2 md:flex gap-2 lg:gap-3">
         <button onclick="switchTab('pm')" id="tab-pm" class="tab-btn active px-5 py-2.5 rounded-xl text-sm font-semibold text-gray-600 hover:text-navy">
             <i class="fas fa-lightbulb mr-2"></i>Product Management
         </button>
@@ -167,7 +197,7 @@
     </div>
 </div>
 
-<div class="max-w-[1400px] mx-auto px-10 py-12">
+<div class="max-w-[1400px] mx-auto px-6 sm:px-10 py-12">
 
 <!-- ══════════════════════════════════════════════
      TAB 1 — PM CASE STUDIES
@@ -1000,13 +1030,22 @@ ORDER BY occurrences DESC;</code></pre>
 
 <!-- ── FOOTER ── -->
 <footer class="bg-navy mt-16 py-8 border-t border-white/10">
-    <div class="max-w-[1400px] mx-auto px-10 flex flex-wrap items-center justify-between gap-4">
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 flex flex-wrap items-center justify-between gap-4">
         <div class="text-gray-400 text-sm">Mohammad Rashad Nadeer Kutty — Learning Hub</div>
         <a href="index.html" class="text-gray-400 hover:text-white text-sm transition-colors flex items-center gap-2"><i class="fas fa-arrow-left text-xs"></i> Back to Portfolio</a>
     </div>
 </footer>
 
 <script>
+    // ── MOBILE MENU ──
+    const menuBtn    = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.querySelector('i').className = isOpen ? 'fas fa-bars text-lg' : 'fas fa-times text-lg';
+    });
+
     // ── MAIN TABS ──
     function switchTab(tab) {
         document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
